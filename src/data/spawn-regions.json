@@ -1,0 +1,981 @@
+{
+  "arms-factory": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/arms-factory.png",
+    "width": 699,
+    "height": 600,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/6/60/9baudcmkiyiy0mb53gn3sd8j7fk5t4k.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "arms-factory-01",
+        "label": "1",
+        "rect": [
+          29,
+          27,
+          210,
+          184
+        ]
+      },
+      {
+        "id": "arms-factory-02",
+        "label": "2",
+        "rect": [
+          239,
+          27,
+          212,
+          184
+        ]
+      },
+      {
+        "id": "arms-factory-03",
+        "label": "3",
+        "rect": [
+          451,
+          27,
+          210,
+          184
+        ]
+      },
+      {
+        "id": "arms-factory-04",
+        "label": "4",
+        "rect": [
+          29,
+          211,
+          210,
+          184
+        ]
+      },
+      {
+        "id": "arms-factory-05",
+        "label": "5",
+        "rect": [
+          239,
+          211,
+          212,
+          184
+        ]
+      },
+      {
+        "id": "arms-factory-06",
+        "label": "6",
+        "rect": [
+          451,
+          211,
+          210,
+          184
+        ]
+      },
+      {
+        "id": "arms-factory-07",
+        "label": "7",
+        "rect": [
+          29,
+          395,
+          210,
+          185
+        ]
+      },
+      {
+        "id": "arms-factory-08",
+        "label": "8",
+        "rect": [
+          239,
+          395,
+          212,
+          185
+        ]
+      },
+      {
+        "id": "arms-factory-09",
+        "label": "9",
+        "rect": [
+          451,
+          395,
+          210,
+          185
+        ]
+      }
+    ]
+  },
+  "sacred-heart-hospital": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/sacred-heart-hospital.png",
+    "width": 644,
+    "height": 604,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/b/b7/6yrku0r8c4ewsnqyolw4ljmgli15j2g.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "sacred-heart-hospital-01",
+        "label": "1",
+        "rect": [
+          66,
+          20,
+          188,
+          175
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-02",
+        "label": "2",
+        "rect": [
+          254,
+          20,
+          201,
+          175
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-03",
+        "label": "3",
+        "rect": [
+          455,
+          20,
+          175,
+          175
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-04",
+        "label": "4",
+        "rect": [
+          66,
+          195,
+          188,
+          175
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-05",
+        "label": "5",
+        "rect": [
+          254,
+          195,
+          201,
+          175
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-06",
+        "label": "6",
+        "rect": [
+          455,
+          195,
+          175,
+          175
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-07",
+        "label": "7",
+        "rect": [
+          66,
+          370,
+          188,
+          174
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-08",
+        "label": "8",
+        "rect": [
+          254,
+          370,
+          201,
+          174
+        ]
+      },
+      {
+        "id": "sacred-heart-hospital-09",
+        "label": "9",
+        "rect": [
+          455,
+          370,
+          175,
+          174
+        ]
+      }
+    ]
+  },
+  "red-church": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/red-church.png",
+    "width": 596,
+    "height": 599,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/9/96/b9yezrlk9lypqlu3mf5q03ica3jsw3a.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "red-church-01",
+        "label": "1",
+        "rect": [
+          73,
+          105,
+          163,
+          141
+        ]
+      },
+      {
+        "id": "red-church-02",
+        "label": "2",
+        "rect": [
+          236,
+          88,
+          164,
+          142
+        ]
+      },
+      {
+        "id": "red-church-03",
+        "label": "3",
+        "rect": [
+          400,
+          69,
+          164,
+          142
+        ]
+      },
+      {
+        "id": "red-church-04",
+        "label": "4",
+        "rect": [
+          73,
+          246,
+          163,
+          142
+        ]
+      },
+      {
+        "id": "red-church-05",
+        "label": "5",
+        "rect": [
+          236,
+          230,
+          164,
+          143
+        ]
+      },
+      {
+        "id": "red-church-06",
+        "label": "6",
+        "rect": [
+          400,
+          211,
+          164,
+          142
+        ]
+      },
+      {
+        "id": "red-church-07",
+        "label": "7",
+        "rect": [
+          73,
+          388,
+          163,
+          142
+        ]
+      },
+      {
+        "id": "red-church-08",
+        "label": "8",
+        "rect": [
+          236,
+          373,
+          164,
+          142
+        ]
+      },
+      {
+        "id": "red-church-09",
+        "label": "9",
+        "rect": [
+          400,
+          353,
+          164,
+          142
+        ]
+      }
+    ]
+  },
+  "lakeside-village": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/lakeside-village.png",
+    "width": 1000,
+    "height": 889,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/thumb/8/8b/kzdr26eadh60k5130spa00v18cu59qr.png/1000px-%E6%B9%96%E6%99%AF%E6%9D%91_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "lakeside-village-01",
+        "label": "1",
+        "rect": [
+          80,
+          83,
+          211,
+          242
+        ]
+      },
+      {
+        "id": "lakeside-village-02",
+        "label": "2",
+        "rect": [
+          291,
+          83,
+          211,
+          242
+        ]
+      },
+      {
+        "id": "lakeside-village-03",
+        "label": "3",
+        "rect": [
+          502,
+          83,
+          212,
+          242
+        ]
+      },
+      {
+        "id": "lakeside-village-04",
+        "label": "4",
+        "rect": [
+          714,
+          83,
+          211,
+          242
+        ]
+      },
+      {
+        "id": "lakeside-village-05",
+        "label": "5",
+        "rect": [
+          80,
+          325,
+          211,
+          243
+        ]
+      },
+      {
+        "id": "lakeside-village-06",
+        "label": "6",
+        "rect": [
+          291,
+          325,
+          211,
+          243
+        ]
+      },
+      {
+        "id": "lakeside-village-07",
+        "label": "7",
+        "rect": [
+          502,
+          325,
+          212,
+          243
+        ]
+      },
+      {
+        "id": "lakeside-village-08",
+        "label": "8",
+        "rect": [
+          714,
+          325,
+          211,
+          243
+        ]
+      },
+      {
+        "id": "lakeside-village-09",
+        "label": "9",
+        "rect": [
+          80,
+          568,
+          211,
+          241
+        ]
+      },
+      {
+        "id": "lakeside-village-10",
+        "label": "10",
+        "rect": [
+          291,
+          568,
+          211,
+          241
+        ]
+      },
+      {
+        "id": "lakeside-village-11",
+        "label": "11",
+        "rect": [
+          502,
+          568,
+          212,
+          241
+        ]
+      },
+      {
+        "id": "lakeside-village-12",
+        "label": "12",
+        "rect": [
+          714,
+          568,
+          211,
+          241
+        ]
+      }
+    ]
+  },
+  "moonlit-river-park": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/moonlit-river-park.png",
+    "width": 1000,
+    "height": 692,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/thumb/e/e2/34mcoxrs0b55o51b95m734z61qr3jaj.png/1000px-%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "moonlit-river-park-01",
+        "label": "1",
+        "rect": [
+          10,
+          60,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-02",
+        "label": "2",
+        "rect": [
+          255,
+          60,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-03",
+        "label": "3",
+        "rect": [
+          500,
+          60,
+          246,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-04",
+        "label": "4",
+        "rect": [
+          746,
+          60,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-05",
+        "label": "5",
+        "rect": [
+          10,
+          250,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-06",
+        "label": "6",
+        "rect": [
+          255,
+          250,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-07",
+        "label": "7",
+        "rect": [
+          500,
+          250,
+          246,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-08",
+        "label": "8",
+        "rect": [
+          746,
+          250,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-09",
+        "label": "9",
+        "rect": [
+          10,
+          440,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-10",
+        "label": "10",
+        "rect": [
+          255,
+          440,
+          245,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-11",
+        "label": "11",
+        "rect": [
+          500,
+          440,
+          246,
+          190
+        ]
+      },
+      {
+        "id": "moonlit-river-park-12",
+        "label": "12",
+        "rect": [
+          746,
+          440,
+          245,
+          190
+        ]
+      }
+    ]
+  },
+  "leos-memory": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/leos-memory.png",
+    "width": 1000,
+    "height": 848,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/thumb/8/8b/9rdnsq8ag5h9041nr7lku134bz6sdmt.png/1000px-%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "leos-memory-01",
+        "label": "1",
+        "rect": [
+          51,
+          38,
+          296,
+          260
+        ]
+      },
+      {
+        "id": "leos-memory-02",
+        "label": "2",
+        "rect": [
+          347,
+          38,
+          297,
+          260
+        ]
+      },
+      {
+        "id": "leos-memory-03",
+        "label": "3",
+        "rect": [
+          644,
+          38,
+          298,
+          260
+        ]
+      },
+      {
+        "id": "leos-memory-04",
+        "label": "4",
+        "rect": [
+          51,
+          298,
+          296,
+          261
+        ]
+      },
+      {
+        "id": "leos-memory-05",
+        "label": "5",
+        "rect": [
+          347,
+          298,
+          297,
+          261
+        ]
+      },
+      {
+        "id": "leos-memory-06",
+        "label": "6",
+        "rect": [
+          644,
+          298,
+          298,
+          261
+        ]
+      },
+      {
+        "id": "leos-memory-07",
+        "label": "7",
+        "rect": [
+          51,
+          559,
+          296,
+          260
+        ]
+      },
+      {
+        "id": "leos-memory-08",
+        "label": "8",
+        "rect": [
+          347,
+          559,
+          297,
+          260
+        ]
+      },
+      {
+        "id": "leos-memory-09",
+        "label": "9",
+        "rect": [
+          644,
+          559,
+          298,
+          260
+        ]
+      }
+    ]
+  },
+  "eversleeping-town": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/eversleeping-town.png",
+    "width": 603,
+    "height": 522,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/d/d3/a02ewedkobw5asq8giojuwfcwyxbayn.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "eversleeping-town-01",
+        "label": "1",
+        "rect": [
+          18,
+          30,
+          136,
+          145
+        ]
+      },
+      {
+        "id": "eversleeping-town-02",
+        "label": "2",
+        "rect": [
+          154,
+          30,
+          137,
+          145
+        ]
+      },
+      {
+        "id": "eversleeping-town-03",
+        "label": "3",
+        "rect": [
+          291,
+          30,
+          137,
+          145
+        ]
+      },
+      {
+        "id": "eversleeping-town-04",
+        "label": "4",
+        "rect": [
+          18,
+          175,
+          136,
+          146
+        ]
+      },
+      {
+        "id": "eversleeping-town-05",
+        "label": "5",
+        "rect": [
+          154,
+          175,
+          137,
+          146
+        ]
+      },
+      {
+        "id": "eversleeping-town-06",
+        "label": "6",
+        "rect": [
+          291,
+          175,
+          137,
+          146
+        ]
+      },
+      {
+        "id": "eversleeping-town-07",
+        "label": "7",
+        "rect": [
+          18,
+          321,
+          136,
+          145
+        ]
+      },
+      {
+        "id": "eversleeping-town-08",
+        "label": "8",
+        "rect": [
+          154,
+          321,
+          137,
+          145
+        ]
+      },
+      {
+        "id": "eversleeping-town-09",
+        "label": "9",
+        "rect": [
+          291,
+          321,
+          137,
+          145
+        ]
+      },
+      {
+        "id": "eversleeping-town-10",
+        "label": "10",
+        "rect": [
+          428,
+          30,
+          158,
+          243
+        ]
+      }
+    ]
+  },
+  "chinatown": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/chinatown.png",
+    "width": 1000,
+    "height": 856,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/thumb/f/f5/ikrgmjiu0xwkh5ariqsia3z13lkucpl.png/1000px-%E5%94%90%E4%BA%BA%E8%A1%97_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "chinatown-01",
+        "label": "1",
+        "rect": [
+          62,
+          30,
+          302,
+          264
+        ]
+      },
+      {
+        "id": "chinatown-02",
+        "label": "2",
+        "rect": [
+          364,
+          30,
+          303,
+          264
+        ]
+      },
+      {
+        "id": "chinatown-03",
+        "label": "3",
+        "rect": [
+          667,
+          30,
+          303,
+          264
+        ]
+      },
+      {
+        "id": "chinatown-04",
+        "label": "4",
+        "rect": [
+          62,
+          294,
+          302,
+          265
+        ]
+      },
+      {
+        "id": "chinatown-05",
+        "label": "5",
+        "rect": [
+          364,
+          294,
+          303,
+          265
+        ]
+      },
+      {
+        "id": "chinatown-06",
+        "label": "6",
+        "rect": [
+          667,
+          294,
+          303,
+          265
+        ]
+      },
+      {
+        "id": "chinatown-07",
+        "label": "7",
+        "rect": [
+          62,
+          559,
+          302,
+          263
+        ]
+      },
+      {
+        "id": "chinatown-08",
+        "label": "8",
+        "rect": [
+          364,
+          559,
+          303,
+          263
+        ]
+      },
+      {
+        "id": "chinatown-09",
+        "label": "9",
+        "rect": [
+          667,
+          559,
+          303,
+          263
+        ]
+      }
+    ]
+  },
+  "darkwoods": {
+    "version": 1,
+    "imagePath": "/images/spawn-regions/darkwoods.png",
+    "width": 1000,
+    "height": 1014,
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+    "sourceImage": "https://patchwiki.biligame.com/images/dwrg/thumb/0/06/9qad0malvpx988sp424q3rh2araq1yw.png/1000px-%E4%B8%8D%E5%BD%92%E6%9E%97_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+    "checkedAt": "2026-12-03",
+    "regions": [
+      {
+        "id": "darkwoods-01",
+        "label": "1",
+        "rect": [
+          34,
+          33,
+          315,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-02",
+        "label": "2",
+        "rect": [
+          349,
+          33,
+          316,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-03",
+        "label": "3",
+        "rect": [
+          665,
+          33,
+          315,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-04",
+        "label": "4",
+        "rect": [
+          34,
+          339,
+          315,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-05",
+        "label": "5",
+        "rect": [
+          349,
+          339,
+          316,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-06",
+        "label": "6",
+        "rect": [
+          665,
+          339,
+          315,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-07",
+        "label": "7",
+        "rect": [
+          34,
+          645,
+          315,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-08",
+        "label": "8",
+        "rect": [
+          349,
+          645,
+          316,
+          306
+        ]
+      },
+      {
+        "id": "darkwoods-09",
+        "label": "9",
+        "rect": [
+          665,
+          645,
+          315,
+          306
+        ]
+      }
+    ]
+  }
+}

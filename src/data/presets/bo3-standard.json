@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "config": {
+    "teams": {
+      "A": {
+        "name": "Team A"
+      },
+      "B": {
+        "name": "Team B"
+      }
+    },
+    "format": "Bo3",
+    "gameCount": 3,
+    "startingTeam": "B",
+    "sides": {
+      "mode": "alternate",
+      "firstSurvivorTeam": "A"
+    },
+    "spawnSelection": true
+  },
+  "rules": {
+    "schemaVersion": 1,
+    "id": "bo3-standard",
+    "name": {
+      "en": "Bo3 Standard (sample)",
+      "th": "Bo3 มาตรฐาน (ตัวอย่าง)"
+    },
+    "banCounts": {
+      "survivor": 1,
+      "hunter": 1
+    },
+    "steps": [
+      {
+        "id": "ban-survivor-1",
+        "team": "starting",
+        "action": "ban",
+        "characterSide": "survivor"
+      },
+      {
+        "id": "ban-hunter-1",
+        "team": "other",
+        "action": "ban",
+        "characterSide": "hunter"
+      },
+      {
+        "id": "pick-survivor-1",
+        "team": "survivor",
+        "action": "pick",
+        "characterSide": "survivor"
+      },
+      {
+        "id": "pick-survivor-2",
+        "team": "survivor",
+        "action": "pick",
+        "characterSide": "survivor"
+      },
+      {
+        "id": "pick-survivor-3",
+        "team": "survivor",
+        "action": "pick",
+        "characterSide": "survivor"
+      },
+      {
+        "id": "pick-survivor-4",
+        "team": "survivor",
+        "action": "pick",
+        "characterSide": "survivor"
+      },
+      {
+        "id": "pick-hunter-1",
+        "team": "hunter",
+        "action": "pick",
+        "characterSide": "hunter"
+      }
+    ],
+    "globalBan": {
+      "enabled": true,
+      "carryPicks": true,
+      "carryBans": false
+    },
+    "timer": {
+      "enabled": true,
+      "seconds": 45,
+      "onTimeout": "wait_admin"
+    }
+  }
+}

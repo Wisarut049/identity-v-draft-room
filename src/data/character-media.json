@@ -1,0 +1,1068 @@
+{
+  "survivor-01": {
+    "portraitPath": "/images/characters/survivor-01/portrait.png",
+    "artworkPath": "/images/characters/survivor-01/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953683.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 198 559",
+      "width": 198,
+      "height": 559
+    }
+  },
+  "survivor-02": {
+    "portraitPath": "/images/characters/survivor-02/portrait.png",
+    "artworkPath": "/images/characters/survivor-02/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953684.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "8 0 213 559",
+      "width": 231,
+      "height": 559
+    }
+  },
+  "survivor-03": {
+    "portraitPath": "/images/characters/survivor-03/portrait.png",
+    "artworkPath": "/images/characters/survivor-03/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953685.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 220 558",
+      "width": 224,
+      "height": 558
+    }
+  },
+  "survivor-04": {
+    "portraitPath": "/images/characters/survivor-04/portrait.png",
+    "artworkPath": "/images/characters/survivor-04/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953688.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-05": {
+    "portraitPath": "/images/characters/survivor-05/portrait.png",
+    "artworkPath": "/images/characters/survivor-05/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953689.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "11 0 217 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-06": {
+    "portraitPath": "/images/characters/survivor-06/portrait.png",
+    "artworkPath": "/images/characters/survivor-06/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953690.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-07": {
+    "portraitPath": "/images/characters/survivor-07/portrait.png",
+    "artworkPath": "/images/characters/survivor-07/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953692.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-08": {
+    "portraitPath": "/images/characters/survivor-08/portrait.png",
+    "artworkPath": "/images/characters/survivor-08/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953693.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-09": {
+    "portraitPath": "/images/characters/survivor-09/portrait.png",
+    "artworkPath": "/images/characters/survivor-09/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953696.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-10": {
+    "portraitPath": "/images/characters/survivor-10/portrait.png",
+    "artworkPath": "/images/characters/survivor-10/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953699.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-11": {
+    "portraitPath": "/images/characters/survivor-11/portrait.png",
+    "artworkPath": "/images/characters/survivor-11/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953700.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "14 0 211 559",
+      "width": 228,
+      "height": 559
+    }
+  },
+  "survivor-12": {
+    "portraitPath": "/images/characters/survivor-12/portrait.png",
+    "artworkPath": "/images/characters/survivor-12/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953701.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 222 559",
+      "width": 226,
+      "height": 559
+    }
+  },
+  "survivor-13": {
+    "portraitPath": "/images/characters/survivor-13/portrait.png",
+    "artworkPath": "/images/characters/survivor-13/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953703.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-14": {
+    "portraitPath": "/images/characters/survivor-14/portrait.png",
+    "artworkPath": "/images/characters/survivor-14/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953704.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 243 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-15": {
+    "portraitPath": "/images/characters/survivor-15/portrait.png",
+    "artworkPath": "/images/characters/survivor-15/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953705.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-16": {
+    "portraitPath": "/images/characters/survivor-16/portrait.png",
+    "artworkPath": "/images/characters/survivor-16/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953706.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 244 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-17": {
+    "portraitPath": "/images/characters/survivor-17/portrait.png",
+    "artworkPath": "/images/characters/survivor-17/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953710.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-18": {
+    "portraitPath": "/images/characters/survivor-18/portrait.png",
+    "artworkPath": "/images/characters/survivor-18/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953712.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-19": {
+    "portraitPath": "/images/characters/survivor-19/portrait.png",
+    "artworkPath": "/images/characters/survivor-19/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953714.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-20": {
+    "portraitPath": "/images/characters/survivor-20/portrait.png",
+    "artworkPath": "/images/characters/survivor-20/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953717.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 243 559",
+      "width": 243,
+      "height": 559
+    }
+  },
+  "survivor-21": {
+    "portraitPath": "/images/characters/survivor-21/portrait.png",
+    "artworkPath": "/images/characters/survivor-21/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953719.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-22": {
+    "portraitPath": "/images/characters/survivor-22/portrait.png",
+    "artworkPath": "/images/characters/survivor-22/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953720.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 241 558",
+      "width": 241,
+      "height": 558
+    }
+  },
+  "survivor-23": {
+    "portraitPath": "/images/characters/survivor-23/portrait.png",
+    "artworkPath": "/images/characters/survivor-23/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953721.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 238 558",
+      "width": 239,
+      "height": 558
+    }
+  },
+  "survivor-24": {
+    "portraitPath": "/images/characters/survivor-24/portrait.png",
+    "artworkPath": "/images/characters/survivor-24/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953722.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-25": {
+    "portraitPath": "/images/characters/survivor-25/portrait.png",
+    "artworkPath": "/images/characters/survivor-25/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953723.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-26": {
+    "portraitPath": "/images/characters/survivor-26/portrait.png",
+    "artworkPath": "/images/characters/survivor-26/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953724.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-27": {
+    "portraitPath": "/images/characters/survivor-27/portrait.png",
+    "artworkPath": "/images/characters/survivor-27/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953725.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-28": {
+    "portraitPath": "/images/characters/survivor-28/portrait.png",
+    "artworkPath": "/images/characters/survivor-28/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953726.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 4 246 555",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-29": {
+    "portraitPath": "/images/characters/survivor-29/portrait.png",
+    "artworkPath": "/images/characters/survivor-29/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210618/35290_954728.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-30": {
+    "portraitPath": "/images/characters/survivor-30/portrait.png",
+    "artworkPath": "/images/characters/survivor-30/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953728.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-31": {
+    "portraitPath": "/images/characters/survivor-31/portrait.png",
+    "artworkPath": "/images/characters/survivor-31/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953727.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 186 559",
+      "width": 190,
+      "height": 559
+    }
+  },
+  "survivor-32": {
+    "portraitPath": "/images/characters/survivor-32/portrait.png",
+    "artworkPath": "/images/characters/survivor-32/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211012/35290_978000.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-33": {
+    "portraitPath": "/images/characters/survivor-33/portrait.png",
+    "artworkPath": "/images/characters/survivor-33/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211012/35290_978006.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-34": {
+    "portraitPath": "/images/characters/survivor-34/portrait.png",
+    "artworkPath": "/images/characters/survivor-34/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211227/35290_994160.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 174 559",
+      "width": 174,
+      "height": 559
+    }
+  },
+  "survivor-35": {
+    "portraitPath": "/images/characters/survivor-35/portrait.png",
+    "artworkPath": "/images/characters/survivor-35/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211227/35290_994166.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-36": {
+    "portraitPath": "/images/characters/survivor-36/portrait.png",
+    "artworkPath": "/images/characters/survivor-36/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035434.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-37": {
+    "portraitPath": "/images/characters/survivor-37/portrait.png",
+    "artworkPath": "/images/characters/survivor-37/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035438.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "survivor-38": {
+    "portraitPath": "/images/characters/survivor-38/portrait.png",
+    "artworkPath": "/images/characters/survivor-38/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035457.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 239 559",
+      "width": 239,
+      "height": 559
+    }
+  },
+  "survivor-39": {
+    "portraitPath": "/images/characters/survivor-39/portrait.png",
+    "artworkPath": "/images/characters/survivor-39/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20221130/35290_1055507.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "463 99 322 819",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-40": {
+    "portraitPath": "/images/characters/survivor-40/portrait.png",
+    "artworkPath": "/images/characters/survivor-40/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230621/35290_1094464.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "492 139 296 783",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-41": {
+    "portraitPath": "/images/characters/survivor-41/portrait.png",
+    "artworkPath": "/images/characters/survivor-41/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230718/35290_1099346.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "426 81 481 816",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-42": {
+    "portraitPath": "/images/characters/survivor-42/portrait.png",
+    "artworkPath": "/images/characters/survivor-42/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230830/35290_1107112.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "397 121 353 781",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-43": {
+    "portraitPath": "/images/characters/survivor-43/portrait.png",
+    "artworkPath": "/images/characters/survivor-43/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240118/35290_1132794.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "286 137 489 768",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-44": {
+    "portraitPath": "/images/characters/survivor-44/portrait.png",
+    "artworkPath": "/images/characters/survivor-44/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240410/35290_1148361.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "330 106 426 805",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-45": {
+    "portraitPath": "/images/characters/survivor-45/portrait.png",
+    "artworkPath": "/images/characters/survivor-45/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240603/35290_1158771.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "406 119 327 805",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-46": {
+    "portraitPath": "/images/characters/survivor-46/portrait.png",
+    "artworkPath": "/images/characters/survivor-46/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20241017/35290_1187462.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "436 94 388 847",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-47": {
+    "portraitPath": "/images/characters/survivor-47/portrait.png",
+    "artworkPath": "/images/characters/survivor-47/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250114/35290_1206703.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "464 95 310 844",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-48": {
+    "portraitPath": "/images/characters/survivor-48/portrait.png",
+    "artworkPath": "/images/characters/survivor-48/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250217/35290_1212168.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "290 97 467 838",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-49": {
+    "portraitPath": "/images/characters/survivor-49/portrait.png",
+    "artworkPath": "/images/characters/survivor-49/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250522/35290_1236160.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "423 127 282 799",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-50": {
+    "portraitPath": "/images/characters/survivor-50/portrait.png",
+    "artworkPath": "/images/characters/survivor-50/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250922/35290_1260609.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "449 159 316 777",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-51": {
+    "portraitPath": "/images/characters/survivor-51/portrait.png",
+    "artworkPath": "/images/characters/survivor-51/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260123/35290_1283385.html",
+    "rotationY": 0,
+    "artworkFrame": {
+      "viewBox": "212 165 466 754",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-52": {
+    "portraitPath": "/images/characters/survivor-52/portrait.png",
+    "artworkPath": "/images/characters/survivor-52/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260603/35290_1302764.html",
+    "rotationY": 0,
+    "artworkFrame": {
+      "viewBox": "349 114 325 854",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "survivor-53": {
+    "portraitPath": "/images/characters/survivor-53/portrait.png",
+    "artworkPath": "/images/characters/survivor-53/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260920/35290_1314376.html",
+    "artworkFrame": {
+      "viewBox": "391 131 322 794",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-01": {
+    "portraitPath": "/images/characters/hunter-01/portrait.png",
+    "artworkPath": "/images/characters/hunter-01/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953640.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-02": {
+    "portraitPath": "/images/characters/hunter-02/portrait.png",
+    "artworkPath": "/images/characters/hunter-02/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953665.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-03": {
+    "portraitPath": "/images/characters/hunter-03/portrait.png",
+    "artworkPath": "/images/characters/hunter-03/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953664.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-04": {
+    "portraitPath": "/images/characters/hunter-04/portrait.png",
+    "artworkPath": "/images/characters/hunter-04/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953666.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-05": {
+    "portraitPath": "/images/characters/hunter-05/portrait.png",
+    "artworkPath": "/images/characters/hunter-05/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953667.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-06": {
+    "portraitPath": "/images/characters/hunter-06/portrait.png",
+    "artworkPath": "/images/characters/hunter-06/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953669.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-07": {
+    "portraitPath": "/images/characters/hunter-07/portrait.png",
+    "artworkPath": "/images/characters/hunter-07/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953670.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 7 246 479",
+      "width": 246,
+      "height": 487
+    }
+  },
+  "hunter-08": {
+    "portraitPath": "/images/characters/hunter-08/portrait.png",
+    "artworkPath": "/images/characters/hunter-08/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953671.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-09": {
+    "portraitPath": "/images/characters/hunter-09/portrait.png",
+    "artworkPath": "/images/characters/hunter-09/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953672.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-10": {
+    "portraitPath": "/images/characters/hunter-10/portrait.png",
+    "artworkPath": "/images/characters/hunter-10/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953673.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-11": {
+    "portraitPath": "/images/characters/hunter-11/portrait.png",
+    "artworkPath": "/images/characters/hunter-11/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953674.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-12": {
+    "portraitPath": "/images/characters/hunter-12/portrait.png",
+    "artworkPath": "/images/characters/hunter-12/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953675.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-13": {
+    "portraitPath": "/images/characters/hunter-13/portrait.png",
+    "artworkPath": "/images/characters/hunter-13/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953676.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 3 246 556",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-14": {
+    "portraitPath": "/images/characters/hunter-14/portrait.png",
+    "artworkPath": "/images/characters/hunter-14/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953677.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-15": {
+    "portraitPath": "/images/characters/hunter-15/portrait.png",
+    "artworkPath": "/images/characters/hunter-15/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953678.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-16": {
+    "portraitPath": "/images/characters/hunter-16/portrait.png",
+    "artworkPath": "/images/characters/hunter-16/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953679.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-17": {
+    "portraitPath": "/images/characters/hunter-17/portrait.png",
+    "artworkPath": "/images/characters/hunter-17/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953680.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-18": {
+    "portraitPath": "/images/characters/hunter-18/portrait.png",
+    "artworkPath": "/images/characters/hunter-18/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953681.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-19": {
+    "portraitPath": "/images/characters/hunter-19/portrait.png",
+    "artworkPath": "/images/characters/hunter-19/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/detective/20210618/35292_954748.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-20": {
+    "portraitPath": "/images/characters/hunter-20/portrait.png",
+    "artworkPath": "/images/characters/hunter-20/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210707/35292_958416.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-21": {
+    "portraitPath": "/images/characters/hunter-21/portrait.png",
+    "artworkPath": "/images/characters/hunter-21/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210623/35292_955580.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-22": {
+    "portraitPath": "/images/characters/hunter-22/portrait.png",
+    "artworkPath": "/images/characters/hunter-22/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20211012/35292_978010.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-23": {
+    "portraitPath": "/images/characters/hunter-23/portrait.png",
+    "artworkPath": "/images/characters/hunter-23/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20211227/35292_994171.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-24": {
+    "portraitPath": "/images/characters/hunter-24/portrait.png",
+    "artworkPath": "/images/characters/hunter-24/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20220805/35292_1035420.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 0 246 559",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-25": {
+    "portraitPath": "/images/characters/hunter-25/portrait.png",
+    "artworkPath": "/images/characters/hunter-25/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20220815/35292_1037271.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "0 1 246 558",
+      "width": 246,
+      "height": 559
+    }
+  },
+  "hunter-26": {
+    "portraitPath": "/images/characters/hunter-26/portrait.png",
+    "artworkPath": "/images/characters/hunter-26/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20230621/35292_1094500.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "305 64 618 912",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-27": {
+    "portraitPath": "/images/characters/hunter-27/portrait.png",
+    "artworkPath": "/images/characters/hunter-27/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20230621/35292_1094562.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "268 0 610 904",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-28": {
+    "portraitPath": "/images/characters/hunter-28/portrait.png",
+    "artworkPath": "/images/characters/hunter-28/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20231016/35292_1114959.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "242 132 578 802",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-29": {
+    "portraitPath": "/images/characters/hunter-29/portrait.png",
+    "artworkPath": "/images/characters/hunter-29/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20240301/35292_1140765.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "226 5 587 908",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-30": {
+    "portraitPath": "/images/characters/hunter-30/portrait.png",
+    "artworkPath": "/images/characters/hunter-30/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20240806/35292_1172208.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "276 133 602 768",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-31": {
+    "portraitPath": "/images/characters/hunter-31/portrait.png",
+    "artworkPath": "/images/characters/hunter-31/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20241203/35292_1197616.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "311 104 532 815",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-32": {
+    "portraitPath": "/images/characters/hunter-32/portrait.png",
+    "artworkPath": "/images/characters/hunter-32/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20250408/35292_1225544.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "144 152 642 767",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-33": {
+    "portraitPath": "/images/characters/hunter-33/portrait.png",
+    "artworkPath": "/images/characters/hunter-33/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20250812/35292_1253397.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "384 109 403 826",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-34": {
+    "portraitPath": "/images/characters/hunter-34/portrait.png",
+    "artworkPath": "/images/characters/hunter-34/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20251111/35292_1270318.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "187 111 778 870",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-35": {
+    "portraitPath": "/images/characters/hunter-35/portrait.png",
+    "artworkPath": "/images/characters/hunter-35/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260518/35292_1300567.html",
+    "rotationY": 3.141592653589793,
+    "artworkFrame": {
+      "viewBox": "288 91 544 888",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "hunter-36": {
+    "portraitPath": "/images/characters/hunter-36/portrait.png",
+    "artworkPath": "/images/characters/hunter-36/artwork.png",
+    "modelStatus": "not_bundled",
+    "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260921/35292_1314531.html",
+    "artworkFrame": {
+      "viewBox": "217 73 611 901",
+      "width": 1920,
+      "height": 1080
+    }
+  }
+}

@@ -1,0 +1,3889 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-11-30",
+  "characterCount": 89,
+  "characters": {
+    "survivor-05": {
+      "id": "survivor-05",
+      "name": "Explorer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953689.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-05/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/027de579-1be0-46dd-a097-5c73826da2bc.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953689.html",
+          "kind": "portrait",
+          "bytes": 26856,
+          "sha256": "a565710b688e5303f7b571b31e1769fd7635f38eb99d7dddfefe9cb75f5c0c52"
+        },
+        {
+          "path": "/images/characters/survivor-05/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/6_lh_5284f32.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 193187,
+          "sha256": "02a5c576d4978e6495172f246179ed0267781ba8227aeeb666403aab282430df"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/maoxianjia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/maoxianjia-max.zip"
+      }
+    },
+    "survivor-06": {
+      "id": "survivor-06",
+      "name": "Forward",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953690.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-06/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/6e509d20-2a50-4040-bba0-75b1d7eeee94.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953690.html",
+          "kind": "portrait",
+          "bytes": 28433,
+          "sha256": "86ab9b5d427952c0529226d732108db9255afd7cd5627548796edd83aaab1580"
+        },
+        {
+          "path": "/images/characters/survivor-06/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/12_lh_cc3029f.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 212867,
+          "sha256": "2d8e2e932cd1a09164fe79b21112b5f3c69ee0d88a0cf05dbe5fb5a9ed9f4e18"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qianfeng-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qianfeng-max.zip"
+      }
+    },
+    "survivor-01": {
+      "id": "survivor-01",
+      "name": "Gardener",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953683.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-01/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/665e2486-5f98-4ba8-ab39-cb6e686ccc5e.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953683.html",
+          "kind": "portrait",
+          "bytes": 28527,
+          "sha256": "74792cbe60a40154d56c5d9c212db681604e4aff0db2808f2227213593f54a9b"
+        },
+        {
+          "path": "/images/characters/survivor-01/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/4_lh_3879049.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 169277,
+          "sha256": "4fc545d64a8f77095b4e25954a8c623f2dade9bb756a608a94540ce67183b766"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yuanding-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yuanding-max.zip"
+      }
+    },
+    "survivor-03": {
+      "id": "survivor-03",
+      "name": "Doctor",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953685.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-03/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/a675a651-5ca1-473e-bf25-48f26751c7b9.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953685.html",
+          "kind": "portrait",
+          "bytes": 21920,
+          "sha256": "bec089871b011d4402a20bcf23eacd9783978863792e539f4583cb6add8bd00a"
+        },
+        {
+          "path": "/images/characters/survivor-03/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/1_lh_18c00dd.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 165548,
+          "sha256": "f81093d35681dded2bcb0d507a46675040c5bcdd488a111e7730e9d2933a439e"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yisheng-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yisheng-max.zip"
+      }
+    },
+    "survivor-04": {
+      "id": "survivor-04",
+      "name": "Thief",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953688.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-04/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/19f1f03a-0be5-4902-867e-5319a6242c84.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953688.html",
+          "kind": "portrait",
+          "bytes": 27919,
+          "sha256": "cdb0aab3d7eab15415950050d4cccc962b46cec8c8e374d4343a534099dc21e6"
+        },
+        {
+          "path": "/images/characters/survivor-04/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/3_lh_d955931.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 204185,
+          "sha256": "898b8a1662fa15a2c8580d78e04bc4070184ac643fc7e3c22943b61d24ffe513"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/cishanjia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/cishanjia-max.zip"
+      }
+    },
+    "survivor-02": {
+      "id": "survivor-02",
+      "name": "Lawyer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953684.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-02/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/8eb44fc5-53c8-4316-a4f2-52a21b7db3c6.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953684.html",
+          "kind": "portrait",
+          "bytes": 28545,
+          "sha256": "61b09cbd2543ad3c528158d7b493104f2fefa144ac95b38d5184c2d057a63b6a"
+        },
+        {
+          "path": "/images/characters/survivor-02/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/2_lh_de166a8.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 188069,
+          "sha256": "2dbc06694c628b52083250612124df04fcf9ad91637a3ae7b974da19f412a725"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/lvshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/lvshi-max.zip"
+      }
+    },
+    "survivor-10": {
+      "id": "survivor-10",
+      "name": "Coordinator",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953699.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-10/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/e24f24de-3b30-46f4-b996-6972330012e9.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953699.html",
+          "kind": "portrait",
+          "bytes": 32486,
+          "sha256": "9ce848667838830981b559de072e0428a21a3430e0e18a31f76645f6f7ea3513"
+        },
+        {
+          "path": "/images/characters/survivor-10/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/10_lh_11769e0.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 216404,
+          "sha256": "3e660c6e39dadadc068eec4b0f7e39f90259da947a794fa330cc048301007dfe"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kongjun-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kongjun-max.zip"
+      }
+    },
+    "survivor-07": {
+      "id": "survivor-07",
+      "name": "Cowboy",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953692.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-07/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/fd2725a3-34fe-4a79-861f-9af34c3313d9.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953692.html",
+          "kind": "portrait",
+          "bytes": 26679,
+          "sha256": "2d0c343da415e3550a4920984ddf750117477036eb5bda3c576f6482cc312383"
+        },
+        {
+          "path": "/images/characters/survivor-07/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/16_lh_e56f97c.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 193244,
+          "sha256": "cea9a0724ccb9be941475dd3bee526029524f9e7e75c129a96c4062b8d36412c"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/niuzai-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/niuzai-max.zip"
+      }
+    },
+    "survivor-09": {
+      "id": "survivor-09",
+      "name": "Mechanic",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953696.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-09/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/81e53d5c-f7e6-4118-86a3-2e486833abe6.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953696.html",
+          "kind": "portrait",
+          "bytes": 31379,
+          "sha256": "c7eaeabccd9801ee6436fb41e6c9868035025c37aaa1f068a2cd4722b126a1cf"
+        },
+        {
+          "path": "/images/characters/survivor-09/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/13_lh_47281ff.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 239627,
+          "sha256": "cf1b4814e8950a23052e61dfcdbe29637b61923cb356f60e551fe82c0cfe7dcb"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jixieshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jixieshi-max.zip"
+      }
+    },
+    "survivor-13": {
+      "id": "survivor-13",
+      "name": "The Mind's Eye",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953703.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-13/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/95dcaaa7-e99f-47e8-99b4-5b364e400ade.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953703.html",
+          "kind": "portrait",
+          "bytes": 24675,
+          "sha256": "a7da353801fc060444410720801dc33e3579e6520550e8baccd34489349c180e"
+        },
+        {
+          "path": "/images/characters/survivor-13/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/9_lh_3c8ff84.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 204551,
+          "sha256": "c5623b9baab6d2dac3d9e8dcd04da327cf8a73d62cae7876b014e8a6801d0b86"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 2,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/mangnv-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/mangnv-max.zip"
+      }
+    },
+    "survivor-08": {
+      "id": "survivor-08",
+      "name": "Magician",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953693.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-08/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/e6c12881-5cd8-434d-b36a-f88ecddf474c.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953693.html",
+          "kind": "portrait",
+          "bytes": 22424,
+          "sha256": "7ad204e7cfbf7a1401ebaf3ed753b0af732d603f5ec85e9ed1d7e1676f335c84"
+        },
+        {
+          "path": "/images/characters/survivor-08/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/8_lh_87c58de.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 191512,
+          "sha256": "fdc86a4477b545f091324d40ca967616a3e9368a202539445d952bd48e0f4f5c"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/moshushi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/moshushi-max.zip"
+      }
+    },
+    "survivor-12": {
+      "id": "survivor-12",
+      "name": "Priestess",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953701.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-12/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/a5e46407-e130-42a4-b474-551543dd778b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953701.html",
+          "kind": "portrait",
+          "bytes": 27340,
+          "sha256": "e3fb4924e68128bb2cb4e4c34092abcc7827881d3ee7ea4ec8b0df27e55ee389"
+        },
+        {
+          "path": "/images/characters/survivor-12/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/14_lh_f77b42f.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 190080,
+          "sha256": "b97dd33cb7289dab1ffc55f4c53b1243e099b9b7963f51c7caa1fd3489dec68e"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jisi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jisi-max.zip"
+      }
+    },
+    "survivor-15": {
+      "id": "survivor-15",
+      "name": "Mercenary",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953705.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-15/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/30e5d51a-23e5-46e1-84a4-ac7065b0ae04.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953705.html",
+          "kind": "portrait",
+          "bytes": 26838,
+          "sha256": "39e26079ee5e0b698404e286345298a05577031f3fb5dac29a08ef846184d126"
+        },
+        {
+          "path": "/images/characters/survivor-15/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/7_lh_2561a4a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 201735,
+          "sha256": "8d5fd2a0a9cf9ed1296456b249dbccc844763dd6094a6321d08b2abd63d68a0d"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yongbin-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yongbin-max.zip"
+      }
+    },
+    "survivor-11": {
+      "id": "survivor-11",
+      "name": "Lucky Guy",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953700.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-11/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/93de080c-a10c-4996-a923-0327664ec747.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953700.html",
+          "kind": "portrait",
+          "bytes": 26626,
+          "sha256": "5fbe70de2781238db9896fdd4fab440bdfeab67ecc08f364ec643b7e7b983602"
+        },
+        {
+          "path": "/images/characters/survivor-11/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/5_lh_9ed1fe8.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 150571,
+          "sha256": "958dc7dc13a1e566be0c952d5ea30a33e958541441f4621413d1bc6d0310fc0e"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xingyuner-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xingyuner-max.zip"
+      }
+    },
+    "survivor-16": {
+      "id": "survivor-16",
+      "name": "Female Dancer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953706.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-16/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/623dc62d-e44a-4040-98e5-e3bfb93cc91d.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953706.html",
+          "kind": "portrait",
+          "bytes": 30426,
+          "sha256": "84ef6b61eeb6859a0384c7a1609af85ee582a5633d101dea4ca4b66c0d7e385c"
+        },
+        {
+          "path": "/images/characters/survivor-16/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/11_lh_a7f4ac9.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 188675,
+          "sha256": "e253a2f491d8d540f16b7b03db91ac3a4ac99bd097a6564cc904cbb2ce1351c1"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 2,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/wunv-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/wunv-max.zip"
+      }
+    },
+    "survivor-14": {
+      "id": "survivor-14",
+      "name": "Perfumer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953704.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-14/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20220805/a234a315-a72b-46b8-9063-755960e43550.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953704.html",
+          "kind": "portrait",
+          "bytes": 25344,
+          "sha256": "21a5e43d0180ad17e7a6836783ec2a43db50aacb30114e59b7bf72203702bf82"
+        },
+        {
+          "path": "/images/characters/survivor-14/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/15_lh_43a69f5.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 170637,
+          "sha256": "5a5d274c432f420e7660fdfb51f6ddb9d75c909dafc32d5b424e1f342ac42966"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/tiaoxiangshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/tiaoxiangshi-max.zip"
+      }
+    },
+    "survivor-18": {
+      "id": "survivor-18",
+      "name": "Embalmer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953712.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-18/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/30777d07-9cee-44a2-bc6b-11025743574b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953712.html",
+          "kind": "portrait",
+          "bytes": 25161,
+          "sha256": "82a10f7aa49ec40cca70257f0a6f730d95f05b11728f071026ec718c3a4f8839"
+        },
+        {
+          "path": "/images/characters/survivor-18/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/18_lh_cd86d5f.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 206475,
+          "sha256": "0e551e3304a593e3be41d1e8deb43e50f9b73c2293c003a1a37ffd670452ac7a"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/rulianshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/rulianshi-max.zip"
+      }
+    },
+    "survivor-17": {
+      "id": "survivor-17",
+      "name": "Seer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953710.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-17/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/b30cda26-301e-4c7c-933b-3e7f2c62723e.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953710.html",
+          "kind": "portrait",
+          "bytes": 24491,
+          "sha256": "985cc0d25da2dc2de7eab7b979e20b77c95f1c9c07ecb91f737c96722bd43786"
+        },
+        {
+          "path": "/images/characters/survivor-17/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/17_lh_42b93ea.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 210542,
+          "sha256": "ad377eb43ba2480bdf0b9622a6149fd3d1bec9c58e0c6cb40ab2e6839ff9d1e5"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xianzhi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xianzhi-max.zip"
+      }
+    },
+    "survivor-22": {
+      "id": "survivor-22",
+      "name": "Barmaid",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953720.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-22/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/21470255-773e-4889-b2b6-cd4c425c591a.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953720.html",
+          "kind": "portrait",
+          "bytes": 26345,
+          "sha256": "ac1c11a5e3927f741a1ef76e2202f5b5b7c87f088e9e8ec96eec4ea48563b485"
+        },
+        {
+          "path": "/images/characters/survivor-22/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/24_lh_107a061.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 214701,
+          "sha256": "cd4f8a4c025c8ab5ac6d50160923fb806b10cd60d63ef101604097479dfc4e14"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/tiaojiushi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/tiaojiushi-max.zip"
+      }
+    },
+    "survivor-19": {
+      "id": "survivor-19",
+      "name": "Prospector",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953714.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-19/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/7a5dc2a3-28ad-4f42-9cb6-dff3e385043e.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953714.html",
+          "kind": "portrait",
+          "bytes": 29319,
+          "sha256": "385c46ca455fa94d406b396d572a44e1133a2f8ae18b455a5f2d8bd5f5e25481"
+        },
+        {
+          "path": "/images/characters/survivor-19/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/19_lh_0df194b.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 202282,
+          "sha256": "2c2d27e9ad17b19b092a868fb6b970e7470fe903fe445f2bad6c50f6d15e850c"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kantanyuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kantanyuan-max.zip"
+      }
+    },
+    "survivor-20": {
+      "id": "survivor-20",
+      "name": "Enchantress",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953717.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-20/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/7b26bbb6-0c52-49b0-b55a-1cd78bab8a1b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953717.html",
+          "kind": "portrait",
+          "bytes": 27477,
+          "sha256": "a1e2a8860e50744aa4d1aeb5bf5d8d02a5bd81e83f124a01ccefb0d495319688"
+        },
+        {
+          "path": "/images/characters/survivor-20/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/20_lh_6b07fd0.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 203187,
+          "sha256": "ee7b50128ade4e9e1a1481266ff834664b16dc86e905ab791359644de2633f71"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zhoushushi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zhoushushi-max.zip"
+      }
+    },
+    "survivor-21": {
+      "id": "survivor-21",
+      "name": "Wildling",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953719.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-21/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/b0c4b80a-2a1a-4355-8ba5-8e73723cd333.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953719.html",
+          "kind": "portrait",
+          "bytes": 26518,
+          "sha256": "0c7b1c5d08613b0a42d3b8e7aab1d1eae38eb3f26e882cda32572f45e700bb6d"
+        },
+        {
+          "path": "/images/characters/survivor-21/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/21_lh_edc0469.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 235122,
+          "sha256": "dbbbbe99e2a7c6001c8260c6e05dc6b69562d45a71686a8a1677b596045b7378"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yeren-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yeren-max.zip"
+      }
+    },
+    "survivor-23": {
+      "id": "survivor-23",
+      "name": "First Officer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953721.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-23/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/396d756d-3796-43d5-b748-1767ad55bf72.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953721.html",
+          "kind": "portrait",
+          "bytes": 28370,
+          "sha256": "8802ef23d3b99397c66ebde7e54f23e7ae2e54f9e37d27cf6eec855d1049225d"
+        },
+        {
+          "path": "/images/characters/survivor-23/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/23_lh_b0675c9.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 202639,
+          "sha256": "4f4ee058b6665f688ff88cc835606ef61c0efb1938c0747b1529ebc79d528e1e"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/dafu-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/dafu-max.zip"
+      }
+    },
+    "survivor-24": {
+      "id": "survivor-24",
+      "name": "Acrobat",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953722.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-24/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/7bedd18c-7ddc-4a9b-9329-5236b70c1446.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953722.html",
+          "kind": "portrait",
+          "bytes": 33617,
+          "sha256": "083d0448027d380270950605c681b36618d256db49ebc5f816d052253970d2f2"
+        },
+        {
+          "path": "/images/characters/survivor-24/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/22_lh_507d660.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 222352,
+          "sha256": "7ce6462e01662f5292e4d41d2632fbfc5ca3127d2b6aa3507a43f5ec1126b914"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zajiyanyuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zajiyanyuan-max.zip"
+      }
+    },
+    "survivor-26": {
+      "id": "survivor-26",
+      "name": "Grave Keeper",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953724.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-26/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/6497e8e2-4a4d-4c2b-9765-663d033d8baf.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953724.html",
+          "kind": "portrait",
+          "bytes": 25255,
+          "sha256": "fa3e85843bb6f08f06eb9548676ce7659b8d0412452a1711679bca3ca087d5ae"
+        },
+        {
+          "path": "/images/characters/survivor-26/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/26_lh_3e8ea80.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 202598,
+          "sha256": "5f811c9b7f3b751ef8572c143c66717f3a3e30935d6b710348d74a450f7052ce"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shoumuren-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shoumuren-max.zip"
+      }
+    },
+    "survivor-25": {
+      "id": "survivor-25",
+      "name": "Postman",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953723.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-25/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/4f12910c-8ba1-47ba-8d64-b55a5dfb7d36.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953723.html",
+          "kind": "portrait",
+          "bytes": 25812,
+          "sha256": "05ccaee9fb25bfdb8cc681c830b31dc0260c5bd00a01c0c1bee3ff939e7ef03c"
+        },
+        {
+          "path": "/images/characters/survivor-25/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/25_lh_5dcfab2.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 197247,
+          "sha256": "9d3bacec6f8907c2844722dc0eb8ed8f6f76c6405f75ead62a4b2b80f60eb867"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/youchai-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/youchai-max.zip"
+      }
+    },
+    "survivor-27": {
+      "id": "survivor-27",
+      "name": "\"Prisoner\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953725.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-27/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/a670b8ad-2c7e-430d-a741-925451fcdc26.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953725.html",
+          "kind": "portrait",
+          "bytes": 27487,
+          "sha256": "846d863d9d93bd201207fd2a22858c686fd0fb1320a8c12d4c4432fea6174f33"
+        },
+        {
+          "path": "/images/characters/survivor-27/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/27_lh_1286797.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 207704,
+          "sha256": "3605e6303a9ef3c9c7b6183d8f7487dcaee1fe61fc4388eeefac5919729a9d47"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qiutu-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qiutu-max.zip"
+      }
+    },
+    "survivor-29": {
+      "id": "survivor-29",
+      "name": "Painter",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210618/35290_954728.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-29/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210618/e9470589-46a5-4f2b-ae05-9fc74b147038.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210618/35290_954728.html",
+          "kind": "portrait",
+          "bytes": 30402,
+          "sha256": "048302f1e857be7f90650a5746bd9882597876bef48a0b671bbc05844ef05d00"
+        },
+        {
+          "path": "/images/characters/survivor-29/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/29_lh_e62b07a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 198747,
+          "sha256": "a6385f9a925c0ed2bf3e4d4618a00c6363c6a3a504f5b221801bcbda512c633e"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huajia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huajia-max.zip"
+      }
+    },
+    "survivor-28": {
+      "id": "survivor-28",
+      "name": "Entomologist",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953726.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-28/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/9b0207d4-00c3-4737-a102-7ad850421b79.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953726.html",
+          "kind": "portrait",
+          "bytes": 30547,
+          "sha256": "273b7b4ecf3d4e37e49bd3e934df9c656121ea0cc934063c7d0e4526c17dbb57"
+        },
+        {
+          "path": "/images/characters/survivor-28/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/28_lh_ce9a8c3.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 220247,
+          "sha256": "22f7b6a7c60bdb0537c56862bc98449f5ee730eb1a1f67a82938227c10886360"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kunchnogxuezhe-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kunchongxuezhe-max.zip"
+      }
+    },
+    "survivor-30": {
+      "id": "survivor-30",
+      "name": "Batter",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953728.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-30/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/b5579f5e-485d-4643-9da9-776411867a64.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953728.html",
+          "kind": "portrait",
+          "bytes": 24335,
+          "sha256": "7b033f028ab1422bce7a3271418ba7fac17aa87a574d7748373d1248c4613877"
+        },
+        {
+          "path": "/images/characters/survivor-30/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/30_lh_fc9a92d.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 173831,
+          "sha256": "2b92592eb56c1827d11dc51cc6c18a8a14909d0172ee1493fb08dd780da20f7b"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jiqiushou-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jiqiushou-max.zip"
+      }
+    },
+    "survivor-32": {
+      "id": "survivor-32",
+      "name": "Patient",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211012/35290_978000.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-32/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20211012/7759998f-5637-4325-a929-efcbe0875988.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211012/35290_978000.html",
+          "kind": "portrait",
+          "bytes": 28305,
+          "sha256": "c17350e4b934bcb0eb42cc45d43e32d503175cb05aa4a264a91258da28acc713"
+        },
+        {
+          "path": "/images/characters/survivor-32/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/33_lh_88f3e0a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 187565,
+          "sha256": "b9539a83827c4fc9fb1fc03ae3b0dcff09f6160de1fd486b5a26afb41adb2de4"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/binghuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/binghuan-max.zip"
+      }
+    },
+    "survivor-31": {
+      "id": "survivor-31",
+      "name": "Toy Merchant",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953727.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-31/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/dd394205-52f9-40d8-8bbf-c4aada6d2ab6.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210615/35290_953727.html",
+          "kind": "portrait",
+          "bytes": 25255,
+          "sha256": "e37e7e9870eeffcee8d7dc49a22c9ec2a292c53d26ec5e78a1630b38e4305a7c"
+        },
+        {
+          "path": "/images/characters/survivor-31/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/31_lh_6b3668d.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 148670,
+          "sha256": "665b8b605e6a42a60bf3667a7c0962ccaffa25f418c926fc66ca4b000aa52e52"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/wanjushang-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/wanjushang-max.zip"
+      }
+    },
+    "survivor-36": {
+      "id": "survivor-36",
+      "name": "Weeping Clown",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035434.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-36/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20220805/55baea84-9326-4a02-8979-839c8a0e544a.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035434.html",
+          "kind": "portrait",
+          "bytes": 25966,
+          "sha256": "80f49cce19b86bf1ea4fb6281ba48b4d6aeb8f13dd52263dadb6008168e4b5b2"
+        },
+        {
+          "path": "/images/characters/survivor-36/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/36_lh_169db39.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 183884,
+          "sha256": "2e76a09701a6f15e8acc8e3c347333bbbff9e2eb352822b67dd019ed79253086"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kuqixiaochou-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/kuqixiaochou-max.zip"
+      }
+    },
+    "survivor-33": {
+      "id": "survivor-33",
+      "name": "“Psychologist”",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211012/35290_978006.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-33/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20211012/30a036f3-255c-4c90-b8ef-62d223dfbfe4.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211012/35290_978006.html",
+          "kind": "portrait",
+          "bytes": 27645,
+          "sha256": "9ddd8e11756215d65188f40b93c5517383b303c0a3a59e6bc1d809780414dce3"
+        },
+        {
+          "path": "/images/characters/survivor-33/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/32_lh_f8f3e76.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 198656,
+          "sha256": "1874baca6a0d85cb5045adc7c277fc2b0748b9574875089bfba4d31c7838309f"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xinlixuejia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xinlixuejia-max.zip"
+      }
+    },
+    "survivor-34": {
+      "id": "survivor-34",
+      "name": "Novelist",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211227/35290_994160.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-34/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20211227/98ab8f84-b4b5-4b11-9bb0-74013413ccea.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211227/35290_994160.html",
+          "kind": "portrait",
+          "bytes": 23353,
+          "sha256": "434f1dc8a6fdaa32969b80e025e36e31714a07fefd0aaa4670ddedca4a970ba4"
+        },
+        {
+          "path": "/images/characters/survivor-34/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/34_lh_4c1fc49.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 131922,
+          "sha256": "5b360fb8ecc0a7fdde785347aeceb848356989d36311ea8831cf44af180acc2b"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaoshuojia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaoshuojia-max.zip"
+      }
+    },
+    "survivor-38": {
+      "id": "survivor-38",
+      "name": "Antiquarian",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035457.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-38/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20220805/fcbe320f-2b6b-4a0a-8284-2d4ee037d8a5.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035457.html",
+          "kind": "portrait",
+          "bytes": 23364,
+          "sha256": "a42f24b454c4945888bb494f2fad98ffc2c45a34857ee1ef2c08ec1fc52171b8"
+        },
+        {
+          "path": "/images/characters/survivor-38/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/38_lh_ab3d8d4.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 163065,
+          "sha256": "f8509f010608d33e7be10fce32e1457cb9379bd3e9ac7c3a99809070fef1a501"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/gudongshang-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/gudongshang-max.zip",
+        "cg": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qiushengzhe-gudongshang-pmx.zip"
+      }
+    },
+    "survivor-35": {
+      "id": "survivor-35",
+      "name": "“Little girl”",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211227/35290_994166.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-35/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20211227/8ad268f0-9488-4d59-87cc-eaa7a910bd4b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20211227/35290_994166.html",
+          "kind": "portrait",
+          "bytes": 28992,
+          "sha256": "7940eb93e03093c4a9cc9ff656e1af46df25bbcea5f7ff0bc090aaff3b8d4ce2"
+        },
+        {
+          "path": "/images/characters/survivor-35/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/35_lh_1b90ad1.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 224433,
+          "sha256": "9f3c9be099c32f2958c2663e4d8ce7a86d15f80e4c6bf022c7d16cb8fe25fbaa"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaonvhai-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaonvhai-max.zip"
+      }
+    },
+    "survivor-37": {
+      "id": "survivor-37",
+      "name": "Professor",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035438.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-37/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20220805/401fab5a-962e-4ca2-8ce6-bc7327b823aa.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20220805/35290_1035438.html",
+          "kind": "portrait",
+          "bytes": 25405,
+          "sha256": "a917bd822007f36a879293ba047652326f6dab21c49f124bcdcaed1c3a57b124"
+        },
+        {
+          "path": "/images/characters/survivor-37/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/qsz/37_lh_8a07db6.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 146936,
+          "sha256": "b1336bb2551c89b16adf54684285dd086e55665614d113eb8b3c4176555eb555"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 2,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jiaoshou-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jiaoshou-max.zip"
+      }
+    },
+    "survivor-39": {
+      "id": "survivor-39",
+      "name": "Composer",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20221130/35290_1055507.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-39/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20221201/e1ab66b7-eb76-4920-a9e7-a225ce93ea48.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20221130/35290_1055507.html",
+          "kind": "portrait",
+          "bytes": 31787,
+          "sha256": "7fd680a62e55b1ccc8b99d1a6ce526bf0cab6ef14fbff58e32074a41b3c8e209"
+        },
+        {
+          "path": "/images/characters/survivor-39/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20221201/2d19f310-5b3e-48c9-8c2a-16380d96919e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 325446,
+          "sha256": "fccdc7bbaa93a6517eef0812455b0707e7dec93fb70dc05bba85d2f68935eace"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zuoqujia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zuoqujia-max.zip"
+      }
+    },
+    "survivor-43": {
+      "id": "survivor-43",
+      "name": "Puppeteer",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240118/35290_1132794.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-43/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240118/89e2eb34-223c-42f4-a802-05b61e49c7dd.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240118/35290_1132794.html",
+          "kind": "portrait",
+          "bytes": 160051,
+          "sha256": "79ee2e0e883f2b2c4c7b4655f1aae521c26d663c2e5f38b3c4cd21489f55c081"
+        },
+        {
+          "path": "/images/characters/survivor-43/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240118/a02d8936-796d-4390-95dc-14491b173a21.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 458818,
+          "sha256": "637a57fcb1261d395f5f3de03811568ae8d9028dc4524e7b06f9bc079e823a49"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/model/2024/mos_pmx.zip",
+        "max": "https://id5.res.netease.com/model/2024/mos_max.zip"
+      }
+    },
+    "survivor-40": {
+      "id": "survivor-40",
+      "name": "Journalist",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230621/35290_1094464.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-40/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230621/50daf7f6-cf45-4c90-bbfc-c8a8629d9c41.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230621/35290_1094464.html",
+          "kind": "portrait",
+          "bytes": 113852,
+          "sha256": "18bfc6d47af5b3825ad634e01f66df0b06208588f0874e4b3eab43162336e7c9"
+        },
+        {
+          "path": "/images/characters/survivor-40/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230621/8aa66092-901a-4208-b422-279c0b76a79c.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 251861,
+          "sha256": "2259d85c880ff57e3ea9b825176a6fbbc4dd2aeaf5f4b0d33d73c86565030983"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 5,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jizhe-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jizhe-max.zip"
+      }
+    },
+    "survivor-42": {
+      "id": "survivor-42",
+      "name": "Cheerleader",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230830/35290_1107112.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-42/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230830/814e8184-a5a8-4081-bdf6-2f5971b62966.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230830/35290_1107112.html",
+          "kind": "portrait",
+          "bytes": 151204,
+          "sha256": "c06ee4b787610fd93d76630cbc4c8d0056b63da5ee10ae09724bf3d3bb5af7c9"
+        },
+        {
+          "path": "/images/characters/survivor-42/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230830/a251429d-26b1-4365-a4f2-a0d69953757a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 330650,
+          "sha256": "68db82b04a400859b5985037a3c71c4aea7d315568e6819313df230761527ea7"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/laladuiyuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/laladuiyuan-max.zip"
+      }
+    },
+    "survivor-41": {
+      "id": "survivor-41",
+      "name": "Aeroplanist",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230718/35290_1099346.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-41/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230718/875b26f3-5ac8-444d-a174-23ffaca783ea.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20230718/35290_1099346.html",
+          "kind": "portrait",
+          "bytes": 163091,
+          "sha256": "c4897b4c96bfb947f654b80ed4a7ef65a836efe3b414ba5883b37ad8a34c6eaf"
+        },
+        {
+          "path": "/images/characters/survivor-41/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230718/c39bb5f8-70d3-4a8b-87a4-096fb6ee4f1b.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 444886,
+          "sha256": "97e7f3c7a3906e34d17f04df621817c5b905645a05358bd4713d8a0a695b83e0"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/feixingjia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/feixingjia-max.zip"
+      }
+    },
+    "survivor-45": {
+      "id": "survivor-45",
+      "name": "\"Faro Lady\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240603/35290_1158771.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-45/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240603/5814358f-fb1d-461d-9f00-bdf3982ce32e.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240603/35290_1158771.html",
+          "kind": "portrait",
+          "bytes": 150635,
+          "sha256": "9930376620d564324853d752028ee0b4450113be0a4c210cb65cd497debaa320"
+        },
+        {
+          "path": "/images/characters/survivor-45/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240603/0457efb9-de23-4d6f-bebc-1ad43409d1d9.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 294537,
+          "sha256": "22a547951c2e5da9e1e64db8e36f45f9364bcc62828ec50b7f3e7458a7eb0d24"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/faluonvshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/faluonvshi-max.zip"
+      }
+    },
+    "survivor-46": {
+      "id": "survivor-46",
+      "name": "\"Knight\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20241017/35290_1187462.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-46/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20241017/27f27531-08ad-4c5b-a31b-e22fa675a088.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20241017/35290_1187462.html",
+          "kind": "portrait",
+          "bytes": 130128,
+          "sha256": "3a383c0b9fde58ab31465b533506a92507e175b4b571d5e331a27043bd343998"
+        },
+        {
+          "path": "/images/characters/survivor-46/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20241017/e696a7be-8f84-41bc-b000-55c5eb03409e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 279880,
+          "sha256": "99eb2c8286b9da62fee47293c885fe7d646c9030f19b2433f89c2423d9a4a8a4"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/duxinqishi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/duxinqishi-max.zip"
+      }
+    },
+    "survivor-44": {
+      "id": "survivor-44",
+      "name": "Fire Investigator",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240410/35290_1148361.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-44/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240410/aa54b149-2cf6-4d63-b1f4-6c6c577ae1a9.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20240410/35290_1148361.html",
+          "kind": "portrait",
+          "bytes": 155939,
+          "sha256": "c7cbecf7310336c0ce27e5e590e9f846cab95d93d55a1ca6b55b3360bf013dc8"
+        },
+        {
+          "path": "/images/characters/survivor-44/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240410/8a6fa6a6-092d-4788-ad66-67b2f32e817e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 339373,
+          "sha256": "a5a98cf5ce07908d55d07b4b1bd6e4a525df513e4f69dec8f3cabbe60ca3a55d"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huozaidiaochayuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huozaidiaochayuan-max.zip"
+      }
+    },
+    "survivor-47": {
+      "id": "survivor-47",
+      "name": "Meteorologist",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250114/35290_1206703.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-47/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250114/4b511e39-b2a7-4f97-a6eb-562567e659b8.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250114/35290_1206703.html",
+          "kind": "portrait",
+          "bytes": 123348,
+          "sha256": "6983a1fd6a40c0588a8ff5c7761116fdfc8890410a55a983e0fba870e202848b"
+        },
+        {
+          "path": "/images/characters/survivor-47/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250114/e3d75689-76d7-43bc-b764-a3993dfaf2fa.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 314500,
+          "sha256": "8c3b92ebdff80c1003f2f7484d253c1a0d75c2bc131beecc182785013ded0291"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qixiangxuejia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/qixiangxuejia-max.zip"
+      }
+    },
+    "survivor-49": {
+      "id": "survivor-49",
+      "name": "\"Escapologist\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250522/35290_1236160.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-49/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250522/a0adfbf6-100b-434f-af5d-4ca2e06f7786.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250522/35290_1236160.html",
+          "kind": "portrait",
+          "bytes": 135926,
+          "sha256": "d8716ed9f186dc6ae7321d9bed6afea475d5451f078d55f27e0136823a8846c4"
+        },
+        {
+          "path": "/images/characters/survivor-49/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250522/6e527df0-8a52-4833-868b-24c9bcb40755.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 313606,
+          "sha256": "bf1ba29fa243c9aca4b0ac0a3c10034513986993523eb191675ea8a39c2c6f81"
+        }
+      ],
+      "errors": [],
+      "modelInfo": null,
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/taotuodashi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/taotuodashi-max.zip"
+      }
+    },
+    "survivor-53": {
+      "id": "survivor-53",
+      "name": "\"Prodigy\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260920/35290_1314376.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-53/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260920/495a781b-08c3-4227-a95f-3422ccfa41a0.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260920/35290_1314376.html",
+          "kind": "portrait",
+          "bytes": 107474,
+          "sha256": "c41585dec0bd70a901bf1f17b3c1002e70ad944557109563543d6962f0f50f22"
+        },
+        {
+          "path": "/images/characters/survivor-53/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260921/334107a5-c034-4e4c-b8a7-7451dfae1dc7.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260920/35290_1314376.html",
+          "kind": "artwork",
+          "bytes": 294736,
+          "sha256": "776f1242f86910f5e1a5c6422d9c4d264877f499ec7eeec2956c12edef121fb3"
+        }
+      ],
+      "errors": [],
+      "modelStatus": "source-not-published"
+    },
+    "hunter-01": {
+      "id": "hunter-01",
+      "name": "Hell Ember",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953640.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-01/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/9e79df03-6474-4955-979e-4958a5be87ab.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953640.html",
+          "kind": "portrait",
+          "bytes": 25777,
+          "sha256": "969d2265b500650c1c3bff6e1e7becd932b18ae448695d6a3ed17915e39fddb8"
+        },
+        {
+          "path": "/images/characters/hunter-01/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/1_lh_7c96c8e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 217554,
+          "sha256": "308320eb1a19817bd0695ed9734593102142e02dd15d1a13e3b26a0f4e23afef"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 7,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/changzhang-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/changzhang-max.zip"
+      }
+    },
+    "hunter-02": {
+      "id": "hunter-02",
+      "name": "The Ripper",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953665.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-02/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/5489e18d-502f-426d-9b2b-9aec1564463e.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953665.html",
+          "kind": "portrait",
+          "bytes": 25312,
+          "sha256": "b18af72654ed2eb73b695b9c588b6af054b468147e30b36588cc4b73faebbef2"
+        },
+        {
+          "path": "/images/characters/hunter-02/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/4_lh_62bd6cd.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 183942,
+          "sha256": "e2cdd8feb6dbd687544d13a2a80728453b9d504b6abb83bb4d97ece47307a554"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 2,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jieke-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jieke-max.zip"
+      }
+    },
+    "hunter-03": {
+      "id": "hunter-03",
+      "name": "Smiley Face",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953664.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-03/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/e54fb15c-3254-42d3-a6d4-aca5c227e98d.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953664.html",
+          "kind": "portrait",
+          "bytes": 35865,
+          "sha256": "73b950889f75484fe05ae24383bfd67440da56785a3cf487f31db4869f6dcdb4"
+        },
+        {
+          "path": "/images/characters/hunter-03/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/2_lh_91c8b4b.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 247826,
+          "sha256": "8b7dcf217c171377ea5c50cfa8044dcf6b6bad8a26d831c14809d1309f7003db"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaocho-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaochou-max.zip"
+      }
+    },
+    "hunter-04": {
+      "id": "hunter-04",
+      "name": "Gamekeeper",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953666.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-04/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210722/312935f4-2fcb-4493-899e-db729f4dc94c.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953666.html",
+          "kind": "portrait",
+          "bytes": 31597,
+          "sha256": "85114305f0e4e0beff89be06cfad7beea89a28e999ad1fe65ca7ce2590d2a275"
+        },
+        {
+          "path": "/images/characters/hunter-04/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/3_lh_5512c88.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 252207,
+          "sha256": "489b890084b2c0ca5956b71793defeb19b0a49e6ec94afbf1c0e331b5bdfbcdd"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/lutou-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/lutou-max.zip"
+      }
+    },
+    "hunter-05": {
+      "id": "hunter-05",
+      "name": "The Feaster",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953667.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-05/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/c1e222e8-e4f2-42f4-b361-97ce24bb553c.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953667.html",
+          "kind": "portrait",
+          "bytes": 42529,
+          "sha256": "dd1fdbde839a3117d4c6c161740dd47ed9cdd64afe430fbe8f9fe0089bdee2f1"
+        },
+        {
+          "path": "/images/characters/hunter-05/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/7_lh_0d68007.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 305086,
+          "sha256": "4571c0d9b9bc2d984054e82cb5d8c7d3d96722cac50a587c430223877189bee7"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huangyizhizhu-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huangyizhizhu-max.zip"
+      }
+    },
+    "hunter-06": {
+      "id": "hunter-06",
+      "name": "Geisha",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953669.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-06/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/847634d8-f876-45e5-86a0-09a0b4552f3b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953669.html",
+          "kind": "portrait",
+          "bytes": 35556,
+          "sha256": "eae69bf72b780361c604f8761055cac548a950f971588e61f880a91bf0e1a7a0"
+        },
+        {
+          "path": "/images/characters/hunter-06/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/6_lh_583c593.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 289284,
+          "sha256": "6f28c9585ff51c368b513f6480e825b6f41333f36d09cba49714d0bb8532d37f"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/hongdie-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/hongdie-max.zip"
+      }
+    },
+    "hunter-07": {
+      "id": "hunter-07",
+      "name": "Soul Weaver",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953670.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-07/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/9f65105c-2980-411e-9672-e691f273f8e6.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953670.html",
+          "kind": "portrait",
+          "bytes": 32858,
+          "sha256": "74cb7e1332f74aee61c5c14599a8bc5333e4a5b731b87d9c4fa9bcaf2b8d35fa"
+        },
+        {
+          "path": "/images/characters/hunter-07/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/5_lh_a3d1c3a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 210862,
+          "sha256": "d3959ec66f0d1f0f7c168deabda329266c64ca255e7dec84c259db680ab669df"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 2,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zhizhu-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zhizhu-max.zip"
+      }
+    },
+    "hunter-08": {
+      "id": "hunter-08",
+      "name": "Wu Chang",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953671.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-08/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/47cb02e2-1721-43f0-908f-4d31963e0a99.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953671.html",
+          "kind": "portrait",
+          "bytes": 32589,
+          "sha256": "99417d4c5f7fa955aec032337a3790e2c4e8ea0422fa84e65877c26f6f038105"
+        },
+        {
+          "path": "/images/characters/hunter-08/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/8_lh_449af0a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 235828,
+          "sha256": "4a0b0e4e8f9f2230722c59c9c673bfdb7b7474d032435f74fdb6ed4dc99c26f3"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/susanzhihun-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/susanzhihun-max.zip"
+      }
+    },
+    "hunter-09": {
+      "id": "hunter-09",
+      "name": "Photographer",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953672.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-09/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/634b9047-8d48-4388-811d-c338ede3ca59.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953672.html",
+          "kind": "portrait",
+          "bytes": 28057,
+          "sha256": "9841068d4d011a94f949bec5b20eae4352ff31f2addc728446f078ca5015e05b"
+        },
+        {
+          "path": "/images/characters/hunter-09/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/9_lh_fde8c28.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 221584,
+          "sha256": "4cb3f20ab518bf363f51ddf7fabd1533fdfdfe6aa780c71b2456751dc52a80ad"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/sheyingshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/sheyingshi-max.zip"
+      }
+    },
+    "hunter-10": {
+      "id": "hunter-10",
+      "name": "Mad Eyes",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953673.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-10/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/ac49f994-7c3b-45e7-8d5c-a05f8f2cac8a.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953673.html",
+          "kind": "portrait",
+          "bytes": 33724,
+          "sha256": "bacaec813e4424a03011dcf3bb7a028a2d44040a1064bc7e2b332f4fcba7f84d"
+        },
+        {
+          "path": "/images/characters/hunter-10/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/10_lh_b891a43.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 225424,
+          "sha256": "8cdffcb4e5e18c714cbc65cc1cc83480adf146023174fa5b96445dd9d5669e55"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/fengyan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/fengyan-max.zip"
+      }
+    },
+    "hunter-11": {
+      "id": "hunter-11",
+      "name": "Dream Witch",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953674.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-11/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/e571c4c4-299c-47ee-9dc7-1490878d46c8.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953674.html",
+          "kind": "portrait",
+          "bytes": 34902,
+          "sha256": "361e99cbcab770ee0a2df5ef16e8f0901c38c1215748cd77f044f3e16c1aef26"
+        },
+        {
+          "path": "/images/characters/hunter-11/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/11_lh_c94314c.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 274353,
+          "sha256": "3ac84a7679a32c1e946172bf5f47d0a40542e3e34c30c6f8e2b3709727d1d447"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/mengzhinvwu-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/mengzhinvwu-max.zip"
+      }
+    },
+    "hunter-12": {
+      "id": "hunter-12",
+      "name": "Evil Reptilian",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953675.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-12/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/813f60b5-f679-4d6d-8d18-e6e6db30ddea.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953675.html",
+          "kind": "portrait",
+          "bytes": 29692,
+          "sha256": "2b1d46b724921538fe474a56543ec04c609c72805ee6e1168cc40fd6e3e788a0"
+        },
+        {
+          "path": "/images/characters/hunter-12/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/13_lh_a75e75e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 214056,
+          "sha256": "5825d1ff09e55b483d08b3b1ef373085df29964845bfe7b804e81a4f71d96958"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/niexi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/niexi-max.zip"
+      }
+    },
+    "hunter-13": {
+      "id": "hunter-13",
+      "name": "Axe Boy",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953676.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-13/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/1781d350-a1e8-4429-9a99-63169f006f83.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953676.html",
+          "kind": "portrait",
+          "bytes": 28077,
+          "sha256": "7c444bdc3d3de6d5d4168d03ae687f13c8fa9a655602d5b3b21f4d9ffaa5a2b0"
+        },
+        {
+          "path": "/images/characters/hunter-13/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/12_lh_2a2768e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 231300,
+          "sha256": "c83702aeb2b1a5fb30ec4f39b1b3ad0dc60208f0af4db9691680734ae2c24898"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/aikugui-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/aikugui-max.zip"
+      }
+    },
+    "hunter-14": {
+      "id": "hunter-14",
+      "name": "Bloody Queen",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953677.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-14/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/bdf51604-28c2-4e3b-ad44-100c9126d150.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953677.html",
+          "kind": "portrait",
+          "bytes": 31725,
+          "sha256": "ff46fb18dac600ccb0de571018a8d88576e5f5cd1d820c21cb0c1c5334f729ac"
+        },
+        {
+          "path": "/images/characters/hunter-14/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/14_lh_83c5f1d.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 216226,
+          "sha256": "34168b013f36aecc7ca1752c778328e0944e4e8cd1ba5d64dea4d4cabe334b93"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/hongfuren-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/hongfuren-max.zip"
+      }
+    },
+    "hunter-15": {
+      "id": "hunter-15",
+      "name": "Guard 26",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953678.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-15/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/033916a6-9af6-4e8c-913a-588f41849f28.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953678.html",
+          "kind": "portrait",
+          "bytes": 30412,
+          "sha256": "18dc0d9d15e2f45ed51aa5c27654fab03e84680b9015576a905b8dc6352d884d"
+        },
+        {
+          "path": "/images/characters/hunter-15/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/15_lh_47deb53.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 266481,
+          "sha256": "f88049231e4fcd7f72ecd74e5c05b5756a0f1db0f91a868572c5db2345f0bc85"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/26haoshouwei-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/26haoshouwei-max.zip"
+      }
+    },
+    "hunter-16": {
+      "id": "hunter-16",
+      "name": "\"Disciple\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953679.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-16/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/34349229-5446-41c0-bca4-00fa4adc73c8.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953679.html",
+          "kind": "portrait",
+          "bytes": 21599,
+          "sha256": "3a0c5fdacf12032994e62929f6db159d759afb26a34d1b31fe50b5137e61099c"
+        },
+        {
+          "path": "/images/characters/hunter-16/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/16_lh_3d6e7df.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 219952,
+          "sha256": "1e676186f77d3af60707e3dabd4229eeb99cf24597ded5e7817f9001a6f35d53"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shitu-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shitu-max.zip"
+      }
+    },
+    "hunter-17": {
+      "id": "hunter-17",
+      "name": "Violinist",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953680.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-17/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/b3bef29b-d17e-4fc3-b747-b6110c940557.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953680.html",
+          "kind": "portrait",
+          "bytes": 33578,
+          "sha256": "aeb90bef6af7c124f2eaf9fff06041f3671372e417f85b42460432a34ba6f9a7"
+        },
+        {
+          "path": "/images/characters/hunter-17/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/17_lh_38eb930.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 277252,
+          "sha256": "a82e52228c2b0e5a92af8355e5d03554ef92dcb9bd87ee3f24dc0e1e096b3483"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaotiqinjia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xiaotiqinjia-max.zip"
+      }
+    },
+    "hunter-18": {
+      "id": "hunter-18",
+      "name": "Sculptor",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953681.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-18/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210615/681bb84f-bc28-49d3-9112-28ab9906160b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210615/35292_953681.html",
+          "kind": "portrait",
+          "bytes": 29707,
+          "sha256": "3b240fce900c4edee5164ba88a874e04573f8081bfa38a924fe1d17b98d41b6d"
+        },
+        {
+          "path": "/images/characters/hunter-18/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/18_lh_5c275e7.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 269930,
+          "sha256": "9869a23ae4c185ebb6099e082ffe46474dc68d82095589dbffc896b1546cfcce"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/diaokejia-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/diaokejia-max.zip"
+      }
+    },
+    "hunter-19": {
+      "id": "hunter-19",
+      "name": "“Undead”",
+      "sourcePage": "https://www.identityvgame.com/en/character/detective/20210618/35292_954748.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-19/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210618/02301730-bc73-4a78-981c-9ce4bb1ab38c.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/detective/20210618/35292_954748.html",
+          "kind": "portrait",
+          "bytes": 30633,
+          "sha256": "6c79aded21ff76cb1e8625a28a74d890dc94853486d9770694c5a5e2f00d3b8c"
+        },
+        {
+          "path": "/images/characters/hunter-19/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/19_lh_4a343b6.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 259105,
+          "sha256": "4c6d97a53f99d30c6c6850d1dfa7cf41548f633d0a1488f6e72bd6eb1ba63c8d"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/boshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/boshi-max.zip"
+      }
+    },
+    "hunter-20": {
+      "id": "hunter-20",
+      "name": "The Breaking Wheel",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210707/35292_958416.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-20/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210707/deef658f-f9bc-4276-8556-b40e2927e2da.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210707/35292_958416.html",
+          "kind": "portrait",
+          "bytes": 32492,
+          "sha256": "71f98038977469cb51656b4072c350d7d60cd2afcf1b020e18f72c3432b3f849"
+        },
+        {
+          "path": "/images/characters/hunter-20/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/20_lh_345c901.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 245343,
+          "sha256": "6dfebf9059b601a1652df2e306edb2cfa968e2033bbc4185f77d504d58028e29"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/polun-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/polun-max.zip"
+      }
+    },
+    "hunter-21": {
+      "id": "hunter-21",
+      "name": "Naiad",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210623/35292_955580.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-21/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20210623/d3741409-4db8-4090-a26c-613b8a6bcad7.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20210623/35292_955580.html",
+          "kind": "portrait",
+          "bytes": 29274,
+          "sha256": "4b645408150755e0681f5bab08ea3040a9cbe951f9205655af4eda82c976b025"
+        },
+        {
+          "path": "/images/characters/hunter-21/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/21_lh_2644176.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 200974,
+          "sha256": "bcf75aa770c367653c108365c485c6afc71e59c4a8a6fedb6eed947c87cb9c2a"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yunv-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yunv-max.zip"
+      }
+    },
+    "hunter-22": {
+      "id": "hunter-22",
+      "name": "Wax Artist",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20211012/35292_978010.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-22/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20211012/6247ce10-9214-40c8-b982-5d253bb69dfa.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20211012/35292_978010.html",
+          "kind": "portrait",
+          "bytes": 31919,
+          "sha256": "086b4136ef21ad99f00fe38b0330db7dcd4c071ed58545e85779d07e606e2df3"
+        },
+        {
+          "path": "/images/characters/hunter-22/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/22_lh_4cebfed.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 215878,
+          "sha256": "60d09920866ee098b711a26946249c8e443397a4662076b58ae20d7afa02b47c"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/laxiangshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/laxiangshi-max.zip"
+      }
+    },
+    "hunter-23": {
+      "id": "hunter-23",
+      "name": "\"Nightmare\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20211227/35292_994171.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-23/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20211227/c15bebc9-f333-4f89-a1e9-649c3a7987cf.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20211227/35292_994171.html",
+          "kind": "portrait",
+          "bytes": 33838,
+          "sha256": "30a82430f86adc4187a65a10290d6a3770a9ec65fee008dfc929d2f4108f542c"
+        },
+        {
+          "path": "/images/characters/hunter-23/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/23_lh_8cb8c8e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 215039,
+          "sha256": "433cc79b2518b100fb99aa65acc051741d8ec4ba2e049d76841bd4f726e14f07"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 2,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/emeng-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/emeng-max.zip"
+      }
+    },
+    "hunter-24": {
+      "id": "hunter-24",
+      "name": "Clerk",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20220805/35292_1035420.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-24/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20220805/43300297-922d-421e-b32a-309d407bb198.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20220805/35292_1035420.html",
+          "kind": "portrait",
+          "bytes": 26863,
+          "sha256": "b42055f2ef4d316efbeea7de46bf92621e87944d44852e932d19bd8606158251"
+        },
+        {
+          "path": "/images/characters/hunter-24/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/24_lh_fb43e4e.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 187807,
+          "sha256": "7b50462a48adf72749e09e39489450c3ab40e2bee7c154337267514b9ca76098"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jiluyuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/jiluyuan-max.zip"
+      }
+    },
+    "hunter-25": {
+      "id": "hunter-25",
+      "name": "Hermit",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20220815/35292_1037271.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-25/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20220815/fdcc6b53-258b-46fd-8780-9e88af097978.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20220815/35292_1037271.html",
+          "kind": "portrait",
+          "bytes": 20429,
+          "sha256": "92009c1e807bda427887761247c40284306a3410b547b697d33051bd889baf55"
+        },
+        {
+          "path": "/images/characters/hunter-25/artwork.png",
+          "sourceUrl": "https://id5.res.netease.com/pc/gw/20220408094220/img/jn/jgz/25_lh_7b5422f.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 169985,
+          "sha256": "79382c7c3e00a781d3815f408cb7d1f3ccfcc0441bd91cd6689affb7b9671b04"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 8,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yinshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yinshi-max.zip"
+      }
+    },
+    "survivor-48": {
+      "id": "survivor-48",
+      "name": "Archer",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250217/35290_1212168.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-48/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250217/e8456178-3388-46c8-b463-77bc28cb3739.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250217/35290_1212168.html",
+          "kind": "portrait",
+          "bytes": 213591,
+          "sha256": "25cb8e2a132d49374b4532385ff289d5aaec78add0f1c6294ae2263ea719a9b8"
+        },
+        {
+          "path": "/images/characters/survivor-48/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250217/36a9a893-8a3b-437e-92ac-389e37570374.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 484823,
+          "sha256": "b80436d4c13ae2c28c32ba3f93bc6a7e38b5aeb750d25d366b341c54ab0590fe"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/gongjianshou-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/gongjianshou-max.zip"
+      }
+    },
+    "survivor-52": {
+      "id": "survivor-52",
+      "name": "Mime Artist",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260603/35290_1302764.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-52/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260604/39e1dd16-17d8-4772-9b15-618c6277c7ac.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260603/35290_1302764.html",
+          "kind": "portrait",
+          "bytes": 100039,
+          "sha256": "1cf64b426c3b6c0522a73dd0b6fe3dd69059a7e2b9e3465c8e77df9c027cb2e8"
+        },
+        {
+          "path": "/images/characters/survivor-52/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260604/bf9fce5b-b1e3-436e-8367-af0e7a9051a9.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 326340,
+          "sha256": "5d5eea1cffb2da2ceb93e3873c22aae6e4664f1b9ef9a2c7686549c7ee181b08"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/mjyr-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/mjyr-max.zip"
+      }
+    },
+    "hunter-26": {
+      "id": "hunter-26",
+      "name": "Night Watch",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20230621/35292_1094500.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-26/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230621/5e69d91c-ab7d-4fb1-bdbc-f54af02fba3d.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20230621/35292_1094500.html",
+          "kind": "portrait",
+          "bytes": 31641,
+          "sha256": "cda767fd8899b1f3d992620bc9113a2a19994a10dc8128296dfcdd1fe98d3564"
+        },
+        {
+          "path": "/images/characters/hunter-26/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230621/5e342f25-3511-4ceb-958e-47b0eac0bba2.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 411425,
+          "sha256": "4dfea704d284fa2bb2c861ff5a18f5af273faf2e4e78b686904a8ca99e7e0a47"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shouyeren-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shouyeren-max.zip"
+      }
+    },
+    "survivor-51": {
+      "id": "survivor-51",
+      "name": "Matador",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260123/35290_1283385.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-51/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260123/90190cc0-d041-4807-b77f-868de3af6369.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20260123/35290_1283385.html",
+          "kind": "portrait",
+          "bytes": 146867,
+          "sha256": "515ea76732ef752da768011d77081ea506b320a603ae4775b84b4c76e999455f"
+        },
+        {
+          "path": "/images/characters/survivor-51/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260123/12d0d838-2e93-4a15-87c1-41fd2893b57d.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 328766,
+          "sha256": "3b43ef14907c9683a24d5ff8b534bff956a11549b6610727d2c45ab013eb0cd1"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/douniushi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/douniushi-max.zip"
+      }
+    },
+    "survivor-50": {
+      "id": "survivor-50",
+      "name": "Lanternist",
+      "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250922/35290_1260609.html",
+      "assets": [
+        {
+          "path": "/images/characters/survivor-50/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250922/d569d747-edbe-408d-8388-5e90b0c15bd9.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/survivors/20250922/35290_1260609.html",
+          "kind": "portrait",
+          "bytes": 141486,
+          "sha256": "958b21479da508a31f29437d503fb3934b08a2c50e491e14e85beca322d29734"
+        },
+        {
+          "path": "/images/characters/survivor-50/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250922/9a005ef6-ce58-4e38-9b32-d959544e5bd3.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 290078,
+          "sha256": "17ce5c2efdc6adc916fd6a5cf593cb7c8754b81b7962ca56f5f6c7588b06c30f"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 6,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huandengshi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/huandengshi-max.zip"
+      }
+    },
+    "hunter-28": {
+      "id": "hunter-28",
+      "name": "“Fool's Gold”",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20231016/35292_1114959.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-28/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20231016/3d9d76c7-73e8-4a77-93b4-9b7282620f98.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20231016/35292_1114959.html",
+          "kind": "portrait",
+          "bytes": 166346,
+          "sha256": "bede52511a258d8de770fe69127e8fb07d0f55a0633c7b37ade8029295017483"
+        },
+        {
+          "path": "/images/characters/hunter-28/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20231016/ef62969e-b359-4e4b-bcff-d8de9ad0b11a.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 390063,
+          "sha256": "0569f5aa5f5b995c2ddc9663b533bb1d88ef268db787bfd9c94142a391ec9b35"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yurenjin-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yurenjin-max.zip"
+      }
+    },
+    "hunter-30": {
+      "id": "hunter-30",
+      "name": "\"Goatman\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20240806/35292_1172208.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-30/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240806/af12390c-565c-43de-a555-d8389cc5aa1b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20240806/35292_1172208.html",
+          "kind": "portrait",
+          "bytes": 150554,
+          "sha256": "f37d5d04588aa94f71196bc177a16aae99f36e13867ab6e8eb9b32ae7fc58c99"
+        },
+        {
+          "path": "/images/characters/hunter-30/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240806/e16c7799-7b8f-48c0-993f-16d95f86d5a5.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 498498,
+          "sha256": "bc34f5cf1a0df21239b5183c9201d4e9a48ab5c6c7af4105a169e35725ce0ddc"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/bojiaoyang-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/bojiaoyang-max.zip"
+      }
+    },
+    "hunter-29": {
+      "id": "hunter-29",
+      "name": "The shadow",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20240301/35292_1140765.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-29/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20240301/6a18cae6-bec4-4d9b-9e63-dfb57dea545a.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20240301/35292_1140765.html",
+          "kind": "portrait",
+          "bytes": 207828,
+          "sha256": "3962776b57faf40b2536b1e6a99faa6307b1755b2dc08e8b357fcf6a46a8b9ea"
+        },
+        {
+          "path": "/images/characters/hunter-29/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250529/68ce85a9-0c69-42da-8757-faacf7b65e38.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 560237,
+          "sha256": "8f3363eb0d38c12beccd7019f895fc0b0d4d1027308620fe75d78b07593c1cd2"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shikongzhiying-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/shikongzhiying-max.zip"
+      }
+    },
+    "hunter-27": {
+      "id": "hunter-27",
+      "name": "Opera Singer",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20230621/35292_1094562.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-27/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230621/52fa99ad-a93b-4593-89b3-9d5ac15a8842.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20230621/35292_1094562.html",
+          "kind": "portrait",
+          "bytes": 33540,
+          "sha256": "e833d7d02302e989a76895b27520b7050ab432394e00173070e7d07799e28129"
+        },
+        {
+          "path": "/images/characters/hunter-27/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20230621/6416b6d3-acfa-45ee-b535-0d63476bdf0c.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 572798,
+          "sha256": "49a09864b94928a577720e521d2e7fb220d6634d0d63e31ff3a4e43fee9e1ea3"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 2,
+        "textures": 7,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/gejuyanyuan-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/gejuyanyuan-max.zip"
+      }
+    },
+    "hunter-31": {
+      "id": "hunter-31",
+      "name": "\"Hullabaloo\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20241203/35292_1197616.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-31/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20241203/ccd157f9-5164-4033-aaa1-1aecb93f5acb.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20241203/35292_1197616.html",
+          "kind": "portrait",
+          "bytes": 174898,
+          "sha256": "94b4bf0f38a5dd6ab7453682089283d7fb8a891a1ca662e7ca5dea3c437260a0"
+        },
+        {
+          "path": "/images/characters/hunter-31/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20241203/ff956063-7be5-4944-a00e-ea58c905e22f.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 482405,
+          "sha256": "f3406b63b3ef556721dcec4383006435232f6fe6d56d881904e77e2d6bcaf0ff"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xuanxiao-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/xuanxiao-max.zip"
+      }
+    },
+    "hunter-36": {
+      "id": "hunter-36",
+      "name": "\"Herztier\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260921/35292_1314531.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-36/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260921/7e92d314-e7c2-4a82-a8b6-fbb2ad57a3d0.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260921/35292_1314531.html",
+          "kind": "portrait",
+          "bytes": 115972,
+          "sha256": "0c515b1b4d68380c3b69249c67a1f5544629693228d149c5e9e99056b07c8a87"
+        },
+        {
+          "path": "/images/characters/hunter-36/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260921/48d0b11b-708b-486a-a3d9-282812802951.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260921/35292_1314531.html",
+          "kind": "artwork",
+          "bytes": 695048,
+          "sha256": "e0efa0c9e3898bea3f5277dde4bf842459bf5ae748f5517ffc8f02d4208b6706"
+        }
+      ],
+      "errors": [],
+      "modelStatus": "source-not-published"
+    },
+    "hunter-33": {
+      "id": "hunter-33",
+      "name": "\"Cueist\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20250812/35292_1253397.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-33/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250812/5e77fd25-8b22-480c-a75f-499b8c1b8e8b.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20250812/35292_1253397.html",
+          "kind": "portrait",
+          "bytes": 165280,
+          "sha256": "8904d40a5c4f1eb60f7ad83f3650c04bdcfbecd52a8fc06dba5ffaa337d12802"
+        },
+        {
+          "path": "/images/characters/hunter-33/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20250813/0e3ab43b-4cbe-4c2d-8545-51c8c8bc2cac.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 367433,
+          "sha256": "d53d26465f44ecdd2901e72f0054b7ea64fcef66c587a625c3d148387cda498b"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 4,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/taiqiushou-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/taiqiushou-max.zip"
+      }
+    },
+    "hunter-32": {
+      "id": "hunter-32",
+      "name": "Peddler",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20250408/35292_1225544.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-32/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260630/0b332e44-247e-4450-b9a4-4dcad3fb0dff.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20250408/35292_1225544.html",
+          "kind": "portrait",
+          "bytes": 124257,
+          "sha256": "f27be3355d817bde3b75b16208fbc6651ba1bf211de531f8dc25327ad1360201"
+        },
+        {
+          "path": "/images/characters/hunter-32/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260630/e37843a4-8439-46db-a918-17c1142fd209.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 413177,
+          "sha256": "c8a28f8255ab147eeec9f4f858a85cda479ff7302263dd83e1047b5e328809d1"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 5,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zahuoshang-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/zahuoshang-max.zip"
+      }
+    },
+    "hunter-34": {
+      "id": "hunter-34",
+      "name": "\"Queen Bee\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20251111/35292_1270318.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-34/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20251111/cb150ad0-60fa-4d65-b697-6e3146e806cf.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20251111/35292_1270318.html",
+          "kind": "portrait",
+          "bytes": 191037,
+          "sha256": "685ce13e397e0d0fa9862cbdef44d977bfeb1b874d3559bd95fb0ebddc41bc73"
+        },
+        {
+          "path": "/images/characters/hunter-34/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20251111/eb46929f-5629-4fe2-8f23-e72db665b834.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 705364,
+          "sha256": "1f4d13da1fd8fa768ca2143e714bb2be4caa73e004023ecf511c86888594b4aa"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 3,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/nvfengwang-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/nvfengwang-max.zip"
+      }
+    },
+    "hunter-35": {
+      "id": "hunter-35",
+      "name": "\"Dentist\"",
+      "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260518/35292_1300567.html",
+      "assets": [
+        {
+          "path": "/images/characters/hunter-35/portrait.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260518/2b051864-59f9-495e-b152-df50e9cf4b6a.png",
+          "sourcePage": "https://www.identityvgame.com/en/character/hunters/20260518/35292_1300567.html",
+          "kind": "portrait",
+          "bytes": 152519,
+          "sha256": "36371b303c96e97f7df3988eb397bfda2817b830f7ddde148753b09acb5498d3"
+        },
+        {
+          "path": "/images/characters/hunter-35/artwork.png",
+          "sourceUrl": "https://r.res.easebar.com/pic/20260518/ee74e8c0-5000-4006-9890-62a6437754a9.png",
+          "sourcePage": "https://id5.163.com/nrzx/role.html",
+          "kind": "artwork",
+          "bytes": 546803,
+          "sha256": "d2bfbaa590389bb70985896a88753561d9f8812fff696d1d426bfc5cea16bc4b"
+        }
+      ],
+      "errors": [],
+      "modelInfo": {
+        "animations": 1,
+        "textures": 8,
+        "extensions": []
+      },
+      "modelStatus": "available",
+      "sourceDownloads": {
+        "pmx": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yayi-pmx.zip",
+        "max": "https://id5.res.netease.com/pc/gw/20220408094220/data/moxingzip/yayi-max.zip"
+      }
+    }
+  },
+  "maps": {
+    "arms-factory": {
+      "id": "arms-factory",
+      "name": {
+        "en": "Arms Factory",
+        "th": "โรงงานอาวุธ"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82",
+      "assets": [
+        {
+          "path": "/images/maps/arms-factory/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/0/04/rjtz0glv4e8ii33gorget9l5nlr6zmm.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82",
+          "kind": "scene",
+          "bytes": 1278603,
+          "sha256": "ce4c08042ac96b95c0494445321022e56a3cda29694265d0e5b49fb16ed3f283",
+          "sourceLabel": "军工厂 缩略图.png",
+          "width": "1080",
+          "height": "619"
+        },
+        {
+          "path": "/images/maps/arms-factory/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/4/44/bk8sfefxhz54qr2uxqq6grugfshrczs.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82",
+          "kind": "layout",
+          "bytes": 1986623,
+          "sha256": "fd7981c222364d60168fa5ea9572c8057a3ad8249acf6aa32f1a54eb59cf157b",
+          "sourceLabel": "军工厂 俯视图 全.png",
+          "width": "1354",
+          "height": "1162"
+        },
+        {
+          "path": "/images/maps/arms-factory/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d2/30zlg8r6mtnnxdd8gaupmmwkw1ojcln.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82",
+          "kind": "floor",
+          "bytes": 4803539,
+          "sha256": "0d58901ec813fc3e67f66cd186d635980987d93b1faa6a8f49eb538987511df6",
+          "sourceLabel": "军工厂 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/arms-factory/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/1/1a/kzgm3afijvcoyjt9xoi5b6qjk7gccxk.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82",
+          "kind": "floor",
+          "bytes": 4794259,
+          "sha256": "2ff3c8282f7dc8a5b6ba8d8a3c16e08e3a4e5f8efbc2d9c8c39c6a41ebcbc5da",
+          "sourceLabel": "军工厂 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/arms-factory.png",
+          "bytes": 893318,
+          "sha256": "d3a6d398e247944e87e9d102324c604307aa75f0bb600ed70bb44c101794f95b",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/6/60/9baudcmkiyiy0mb53gn3sd8j7fk5t4k.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82"
+        }
+      ],
+      "errors": []
+    },
+    "red-church": {
+      "id": "red-church",
+      "name": {
+        "en": "Red Church",
+        "th": "โบสถ์แดง"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82",
+      "assets": [
+        {
+          "path": "/images/maps/red-church/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/b/b9/9ua0sqvsbrum8hd0egtpuudlnwmptit.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82",
+          "kind": "scene",
+          "bytes": 1053290,
+          "sha256": "57648df8d3b4e4a561bf48224e97a86d8bda8aa60e394514988610cfdba17eb8",
+          "sourceLabel": "红教堂 缩略图.png",
+          "width": "1071",
+          "height": "627"
+        },
+        {
+          "path": "/images/maps/red-church/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/21/tqsaom4k0h9tijgczzutlq6tyatxtty.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82",
+          "kind": "layout",
+          "bytes": 681122,
+          "sha256": "a67b35e90bf73d3a06b5393925c7958cdeb20ebc092dc45cb7bbde892beb7b4f",
+          "sourceLabel": "红教堂 俯视图 全.png",
+          "width": "596",
+          "height": "599"
+        },
+        {
+          "path": "/images/maps/red-church/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d9/krfyl22lq2k9xpyletojupgx5jcdc71.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82",
+          "kind": "floor",
+          "bytes": 5157587,
+          "sha256": "0a36eec3a89a8cbfdeb53cb7f33fb68a5a2e9947a172ec850c5bf47ee7fad7ff",
+          "sourceLabel": "红教堂 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/red-church/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/b/b0/nvmeoxg15zx9zawt26750ac0lqwo25v.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82",
+          "kind": "floor",
+          "bytes": 5095614,
+          "sha256": "9d08ee40f2d01a5277c04ed64c57208181858eea6f58db81ce533fb77e8fb846",
+          "sourceLabel": "红教堂 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/red-church.png",
+          "bytes": 707957,
+          "sha256": "930f1d864067b13e688c3fe7d5c307047350f3bc5bda9f3cbadfde41f0c2171b",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/9/96/b9yezrlk9lypqlu3mf5q03ica3jsw3a.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82"
+        }
+      ],
+      "errors": []
+    },
+    "sacred-heart-hospital": {
+      "id": "sacred-heart-hospital",
+      "name": {
+        "en": "Sacred Heart Hospital",
+        "th": "โรงพยาบาลพระหฤทัย"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+      "assets": [
+        {
+          "path": "/images/maps/sacred-heart-hospital/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/0/07/m1kbx83jt8db73plztfxqluo8uiq50s.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+          "kind": "scene",
+          "bytes": 1270840,
+          "sha256": "d9ab396c9fdcd6b08d4d118e211776389e317ed0a3dab32e3981e71d7f0f3dd5",
+          "sourceLabel": "圣心医院 缩略图.png",
+          "width": "1080",
+          "height": "619"
+        },
+        {
+          "path": "/images/maps/sacred-heart-hospital/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/6/64/1znuvz3676hq8xyjdd26vxz99l3n3ds.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+          "kind": "layout",
+          "bytes": 819617,
+          "sha256": "2ee9670836b041a6c8c2d90d8b61263e606633e28233a03bfb8c31bfdec894f3",
+          "sourceLabel": "圣心医院 俯视图 全.png",
+          "width": "644",
+          "height": "604"
+        },
+        {
+          "path": "/images/maps/sacred-heart-hospital/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/1/17/irt3siteuyqy11m2ev4h8cntl0jvcaq.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+          "kind": "floor",
+          "bytes": 5343639,
+          "sha256": "dff1254185b3aeceb2c367bc6c731e6610823cdae3b92a6a66b2fa0a9aa8e704",
+          "sourceLabel": "圣心医院 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/sacred-heart-hospital/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/c/cd/1bxmh2ha4xshjiss118epsjov7oz5on.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+          "kind": "floor",
+          "bytes": 5345264,
+          "sha256": "fe265231b18dd7e057ecfdff0cc7aecb7554108c075137131fe2147e92b20fdb",
+          "sourceLabel": "圣心医院 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/sacred-heart-hospital/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/c/cf/5khnhe2pp9lulwdm5moz7bxw8ipsr63.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2",
+          "kind": "floor",
+          "bytes": 5348678,
+          "sha256": "43cbb25e755e638288dde43d9b9ee297f21ea2299563eb6ff2af99caa2fa94f8",
+          "sourceLabel": "圣心医院 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/sacred-heart-hospital.png",
+          "bytes": 849506,
+          "sha256": "8f4a048525292a92b124439696637274986c88957aa180f91af876fb070ce03c",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/b/b7/6yrku0r8c4ewsnqyolw4ljmgli15j2g.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2"
+        }
+      ],
+      "errors": []
+    },
+    "lakeside-village": {
+      "id": "lakeside-village",
+      "name": {
+        "en": "Lakeside Village",
+        "th": "หมู่บ้านริมทะเลสาบ"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+      "assets": [
+        {
+          "path": "/images/maps/lakeside-village/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/1/13/7noepwc0ha98i15ho34b98kpni38xub.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+          "kind": "scene",
+          "bytes": 1047173,
+          "sha256": "d8d9f757c002d9e740d2d015b0eea58db1d97e147f7dbc6ce81a22319b2e3187",
+          "sourceLabel": "湖景村 缩略图.png",
+          "width": "1330",
+          "height": "877"
+        },
+        {
+          "path": "/images/maps/lakeside-village/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/0/0e/h7t6n6gum5qpc0h8mhhk5fissh04xbq.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+          "kind": "layout",
+          "bytes": 1894885,
+          "sha256": "afaef0caef0f1dd384f6aad2c955e3cfe40373886e8c1941cafb7974d4952de2",
+          "sourceLabel": "湖景村 俯视图 全.png",
+          "width": "1280",
+          "height": "1208"
+        },
+        {
+          "path": "/images/maps/lakeside-village/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/5/5b/tvu4hhevg6zw36wuoy1puqbtixytuu4.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+          "kind": "floor",
+          "bytes": 5317359,
+          "sha256": "f6bbc672c3f16c80b61f2f89ca8a01171044c1f8b4c7f9a4b9ee692ae4950ee0",
+          "sourceLabel": "湖景村 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/lakeside-village/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/f/f8/fx9sszkyzub17v3ti2ctlzairoet4wa.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+          "kind": "floor",
+          "bytes": 5288183,
+          "sha256": "074fb8e1d665f0ab66a086f6da2e6365e57366999df8102db18da3c71f0e70f0",
+          "sourceLabel": "湖景村 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/lakeside-village/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/c/cc/61c8y3mxjdeo7mvzut8fiy851uespgs.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91",
+          "kind": "floor",
+          "bytes": 5322173,
+          "sha256": "ce49e24e8008e0efbb2727b5c9c41231d7cb33e00e029ed835edeeb93c4fb05b",
+          "sourceLabel": "湖景村 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/lakeside-village.png",
+          "bytes": 1063969,
+          "sha256": "d567ed41c1ae24ecbe44ac0f7bf3becf5a1d1d585a4be12f6c56d5861ed0c414",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/thumb/8/8b/kzdr26eadh60k5130spa00v18cu59qr.png/1000px-%E6%B9%96%E6%99%AF%E6%9D%91_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91"
+        }
+      ],
+      "errors": []
+    },
+    "moonlit-river-park": {
+      "id": "moonlit-river-park",
+      "name": {
+        "en": "Moonlit River Park",
+        "th": "สวนสนุกแสงจันทร์"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+      "assets": [
+        {
+          "path": "/images/maps/moonlit-river-park/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/6/68/lz5vuf5zmgy80ufuilk5mlp3ampgfas.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+          "kind": "scene",
+          "bytes": 1285154,
+          "sha256": "9e23337b45728e052de577f2cbd14843ce87987ce54c9fdabcd89102aea3c7ad",
+          "sourceLabel": "月亮河公园 缩略图.png",
+          "width": "1299",
+          "height": "965"
+        },
+        {
+          "path": "/images/maps/moonlit-river-park/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/1/10/3qp1mkiy5mhg421bfbytquibtwyh5j8.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+          "kind": "layout",
+          "bytes": 1642936,
+          "sha256": "8d4c283c72736a2dd10af85ba67acf0cb821a4f3e1de5db25ea3acd0d725af4e",
+          "sourceLabel": "月亮河公园 俯视图 全.png",
+          "width": "1492",
+          "height": "1028"
+        },
+        {
+          "path": "/images/maps/moonlit-river-park/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/1/1e/4pybj5d3de3826vsd883x8w5ltrx5j9.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+          "kind": "floor",
+          "bytes": 5504585,
+          "sha256": "a3e3c3c730bb7dfd42c2afd5f157bb6185e61b3cabd4e3f598abd25034d20de9",
+          "sourceLabel": "月亮河公园 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/moonlit-river-park/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/3/3b/85c7kppchcm2u8swoopmjprlu6kfsrc.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+          "kind": "floor",
+          "bytes": 5414668,
+          "sha256": "e619d3d35c272572225c5fc2d3e495611d5c700a8aa6663f534bff42eec846a1",
+          "sourceLabel": "月亮河公园 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/moonlit-river-park/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/8/87/46ijbawy9o6riuqayfaj29q46ajnf7h.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD",
+          "kind": "floor",
+          "bytes": 5472188,
+          "sha256": "dbf2b93d34b75905b02115c6a39c14e04160a4b4a65463c2281ffadc0868d96d",
+          "sourceLabel": "月亮河公园 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/moonlit-river-park.png",
+          "bytes": 976279,
+          "sha256": "c0004997f09666fe4bd413f55d55b9db6ef0ebd19b10fbf936c8d3b61620b012",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/thumb/e/e2/34mcoxrs0b55o51b95m734z61qr3jaj.png/1000px-%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD"
+        }
+      ],
+      "errors": []
+    },
+    "leos-memory": {
+      "id": "leos-memory",
+      "name": {
+        "en": "Leo’s Memory",
+        "th": "ความทรงจำของลีโอ"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+      "assets": [
+        {
+          "path": "/images/maps/leos-memory/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/7/71/tksggiecyf0em996d58h1zi5mlfq6cr.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+          "kind": "scene",
+          "bytes": 1039582,
+          "sha256": "71957123b26e13e10b1af5c692b84646cdf8c03d63f556ee6a803e4b8a555e52",
+          "sourceLabel": "里奥的回忆 缩略图.png",
+          "width": "1085",
+          "height": "629"
+        },
+        {
+          "path": "/images/maps/leos-memory/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/5/53/t9v9ezb7qvnlatez60eex59ab1f7w8p.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+          "kind": "layout",
+          "bytes": 2261647,
+          "sha256": "abc099940c676425391230c025474abe2d7782e5293107a0c22fb0ae49aca981",
+          "sourceLabel": "里奥的回忆 俯视图 全.png",
+          "width": "1372",
+          "height": "1162"
+        },
+        {
+          "path": "/images/maps/leos-memory/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/6/63/qy94mo58cq5gy3tu9a23vpew7zan56r.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+          "kind": "floor",
+          "bytes": 5485529,
+          "sha256": "fab5c7fdf408e1329714a16baffa6443dd0a15a3e56f410128685ecc6e366bdd",
+          "sourceLabel": "里奥的回忆 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/leos-memory/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/29/jdp17us6su47kj7zpyvy3z33bs6kwhp.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+          "kind": "floor",
+          "bytes": 5415028,
+          "sha256": "b7d0a020d58356c58386edee7337da4596c1e5a0bfbe36a5a3639c529aa8a4b9",
+          "sourceLabel": "里奥的回忆 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/leos-memory/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d3/9d4jzsn7uvn6z8jzhsason25t0dz2dr.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86",
+          "kind": "floor",
+          "bytes": 5451280,
+          "sha256": "2eefb7f078750a86a644390cb0c5e160192398f0467898df4431da26ed529389",
+          "sourceLabel": "里奥的回忆 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/leos-memory.png",
+          "bytes": 1440580,
+          "sha256": "cb9fc8247a501494634f25c9a980ecf47668ff6c21a14f9d15655f64963c7015",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/thumb/8/8b/9rdnsq8ag5h9041nr7lku134bz6sdmt.png/1000px-%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86"
+        }
+      ],
+      "errors": []
+    },
+    "eversleeping-town": {
+      "id": "eversleeping-town",
+      "name": {
+        "en": "Eversleeping Town",
+        "th": "เมืองหลับใหล"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87",
+      "assets": [
+        {
+          "path": "/images/maps/eversleeping-town/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/f/f0/jopowg78g3nbcd0xp58h1fwof0sbbkn.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87",
+          "kind": "scene",
+          "bytes": 984289,
+          "sha256": "ff02247a68e26a086a1bc1d8f6b92b3e192fc2c5f329d55b1d081e6592eabff9",
+          "sourceLabel": "永眠镇 缩略图.png",
+          "width": "1406",
+          "height": "784"
+        },
+        {
+          "path": "/images/maps/eversleeping-town/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/2f/cdwrcy0q4j8t8wqmo6gv50xbe0mptak.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87",
+          "kind": "layout",
+          "bytes": 1177594,
+          "sha256": "e40ff57ec3c835424d163ac53d7957e3f2c004d3a9ace57ef1da3f9049e54a3b",
+          "sourceLabel": "永眠镇 俯视图 全.png",
+          "width": "1247",
+          "height": "1454"
+        },
+        {
+          "path": "/images/maps/eversleeping-town/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/f/fc/05unsfh7u88zl6mhq0eo31r66u8gcfn.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87",
+          "kind": "floor",
+          "bytes": 4819999,
+          "sha256": "d38c64dceedbc5077e5684e3b348bc7004ea5533c13365700cbbfba36c45eb45",
+          "sourceLabel": "永眠镇 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/eversleeping-town/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/1/19/tru8gpi3nsomam8q1yp1e8lv0zc8u8m.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87",
+          "kind": "floor",
+          "bytes": 4800071,
+          "sha256": "786fe2652d2d187fdcc8e1420409debfa4483e0c497fb8c2498225a64d587f50",
+          "sourceLabel": "永眠镇 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/eversleeping-town.png",
+          "bytes": 422237,
+          "sha256": "4f057bfa74b4265330891fdc54066009716dc80ed0e40f27586511427711989f",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d3/a02ewedkobw5asq8giojuwfcwyxbayn.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87"
+        }
+      ],
+      "errors": []
+    },
+    "chinatown": {
+      "id": "chinatown",
+      "name": {
+        "en": "Chinatown",
+        "th": "ไชน่าทาวน์"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+      "assets": [
+        {
+          "path": "/images/maps/chinatown/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/3/32/631md1l9yc26hecep7f81vfnp6e3u1p.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+          "kind": "scene",
+          "bytes": 1241202,
+          "sha256": "ca12d43cfe0c0a56ea94ba0ee5bf168ff24ca9ee928f702e12632cfeb1a64939",
+          "sourceLabel": "唐人街 缩略图.png",
+          "width": "1352",
+          "height": "948"
+        },
+        {
+          "path": "/images/maps/chinatown/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/c/cb/4g9knengpuuk8uyssm4zvpf1evw3d80.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+          "kind": "layout",
+          "bytes": 1319278,
+          "sha256": "1e95cb6950096df91cbded88a2f3a3f2a1773f7ce1a560c0b2a9fa7bb3a83b96",
+          "sourceLabel": "唐人街 俯视图 全.png",
+          "width": "1345",
+          "height": "1152"
+        },
+        {
+          "path": "/images/maps/chinatown/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/6/6d/gkznygomoc3a41m6p0a0pbmufuxfxpk.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+          "kind": "floor",
+          "bytes": 5893622,
+          "sha256": "70a896504397133b8cd95991ef7915f9f929747908a54f56ff3e89fb88cd672c",
+          "sourceLabel": "唐人街 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/chinatown/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/6/61/8867509ixi0hgopr2rk8lzle9cxpwd8.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+          "kind": "floor",
+          "bytes": 5782193,
+          "sha256": "1b0f07c3eb7f4e31aaac58fa1f7db6a55c14f5a9653588c405b1afe6db9b58a8",
+          "sourceLabel": "唐人街 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/chinatown/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/9/97/ie2h2dizfsz63hqsqcsnoi6rxxw5o0u.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97",
+          "kind": "floor",
+          "bytes": 5811093,
+          "sha256": "0e28b433ace4be74f5396345e7a1c7c2bfc783d8fe83be31de5c557ea12fa6d9",
+          "sourceLabel": "唐人街 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/chinatown.png",
+          "bytes": 1016359,
+          "sha256": "cc3802886849dea778df9565f2fa0371a5fe325370f5e9acc781ae430ec091a4",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/thumb/f/f5/ikrgmjiu0xwkh5ariqsia3z13lkucpl.png/1000px-%E5%94%90%E4%BA%BA%E8%A1%97_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97"
+        }
+      ],
+      "errors": []
+    },
+    "golden-cave": {
+      "id": "golden-cave",
+      "name": {
+        "en": "Golden Cave",
+        "th": "ถ้ำทองคำ"
+      },
+      "competition": false,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E9%97%AA%E9%87%91%E7%9F%B3%E7%AA%9F",
+      "assets": [
+        {
+          "path": "/images/maps/golden-cave/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/e/ea/om6gsd44tgfpvnmd19ou8z7nc3bivxb.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%97%AA%E9%87%91%E7%9F%B3%E7%AA%9F",
+          "kind": "scene",
+          "bytes": 1285331,
+          "sha256": "3fca6f17f971f93917fc0c90c6fd6c5595f0fa79f0dd7fde8c44ff0dbcf8532b",
+          "sourceLabel": "闪金石窟 缩略图.png",
+          "width": "1360",
+          "height": "945"
+        },
+        {
+          "path": "/images/maps/golden-cave/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d1/ed2w1h6ceyd3unk6pjib6akcar56qmd.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%97%AA%E9%87%91%E7%9F%B3%E7%AA%9F",
+          "kind": "layout",
+          "bytes": 1472465,
+          "sha256": "2b9c7ac99e0b5887f2ad744649707b38773642d01481cbec1bb6cee2a91fa1a0",
+          "sourceLabel": "闪金石窟 俯视图 1.png",
+          "width": "1500",
+          "height": "1016"
+        },
+        {
+          "path": "/images/maps/golden-cave/layout-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/2e/69ex6wlq01mgo14w2o2dmk4a1gygrtl.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%97%AA%E9%87%91%E7%9F%B3%E7%AA%9F",
+          "kind": "layout",
+          "bytes": 1004714,
+          "sha256": "8f2feae9e6cd053b0e2e98c6e2d3f9bdee6609c4a4d9604080d4d94c0b229a84",
+          "sourceLabel": "闪金石窟 俯视图 2.png",
+          "width": "1500",
+          "height": "1016"
+        },
+        {
+          "path": "/images/maps/golden-cave/layout-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d3/atpjw5swv194011ywdz54e5eon33jkf.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E9%97%AA%E9%87%91%E7%9F%B3%E7%AA%9F",
+          "kind": "layout",
+          "bytes": 926371,
+          "sha256": "67806d5a33c2f765b21e2859cd6ea98c33e99e4fc56df07dd36dc842536c2d03",
+          "sourceLabel": "闪金石窟 俯视图 3.png",
+          "width": "1500",
+          "height": "1016"
+        }
+      ],
+      "errors": []
+    },
+    "darkwoods": {
+      "id": "darkwoods",
+      "name": {
+        "en": "Darkwoods",
+        "th": "ป่ามืด"
+      },
+      "competition": true,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+      "assets": [
+        {
+          "path": "/images/maps/darkwoods/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/3/37/205c4u93oep0acx95hdkv58bs6ev3y3.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+          "kind": "scene",
+          "bytes": 942632,
+          "sha256": "b4adb83aca9c885bf56b053b92dca6e1bbcf43f41330eb0ef6a80b94a25776ea",
+          "sourceLabel": "不归林 缩略图.png",
+          "width": "860",
+          "height": "555"
+        },
+        {
+          "path": "/images/maps/darkwoods/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/f/f7/40wez8dwwtlpyuljfmydkle6lpp0gdv.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+          "kind": "layout",
+          "bytes": 1710593,
+          "sha256": "b2c24a4115f0175b326deb60695f79e893f8cab5014690532e4368aa8b7ebdc4",
+          "sourceLabel": "不归林 俯视图 全.png",
+          "width": "1247",
+          "height": "1265"
+        },
+        {
+          "path": "/images/maps/darkwoods/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/f/f3/bfbqm2vwptlrpa5vhcpvi8qywtim7jw.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+          "kind": "floor",
+          "bytes": 5435762,
+          "sha256": "e81307514d8b8c02aa12e69d3ca4369951d53142fd1386016e0da850263acef3",
+          "sourceLabel": "不归林 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/darkwoods/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/5/52/fi5wcf5cr6vl5hrq0pdaao0086x6536.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+          "kind": "floor",
+          "bytes": 5387610,
+          "sha256": "ad8054b5984a94214259a3a3deba9962f568e56c662a4a8a7b1ba6c84c9b3c0b",
+          "sourceLabel": "不归林 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/darkwoods/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/23/kqba34y3u54wyv66erftw2l1gxaip3g.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97",
+          "kind": "floor",
+          "bytes": 5349344,
+          "sha256": "e16790f342717f3283979722d88b37daaf86daf0870af7b88fd9724557118b67",
+          "sourceLabel": "不归林 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/spawn-regions/darkwoods.png",
+          "bytes": 1362890,
+          "sha256": "4ca5083d5b8e8c7387ebc516d601f19e739949a43d7c72de127c4b817e0d29e0",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/thumb/0/06/9qad0malvpx988sp424q3rh2araq1yw.png/1000px-%E4%B8%8D%E5%BD%92%E6%9E%97_%E4%BF%AF%E8%A7%86%E5%9B%BE_%E8%A7%92%E8%89%B2%E5%88%B7%E7%82%B9%E5%8C%BA%E5%9F%9F%E9%80%89%E6%8B%A9.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97"
+        }
+      ],
+      "errors": []
+    },
+    "white-sand-street-asylum": {
+      "id": "white-sand-street-asylum",
+      "name": {
+        "en": "White Sand Street Asylum",
+        "th": "สถานบำบัดถนนทรายขาว"
+      },
+      "competition": false,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E7%99%BD%E6%B2%99%E8%A1%97%E7%96%AF%E4%BA%BA%E9%99%A2",
+      "assets": [
+        {
+          "path": "/images/maps/white-sand-street-asylum/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d6/awqnwa3e74wpisrowpc75v7shgusfco.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%99%BD%E6%B2%99%E8%A1%97%E7%96%AF%E4%BA%BA%E9%99%A2",
+          "kind": "scene",
+          "bytes": 1219289,
+          "sha256": "49d697d93be198987eb76fa23ee9bbce434b805f68303244ba6fbe110b02862c",
+          "sourceLabel": "白沙街疯人院 缩略图.png",
+          "width": "1076",
+          "height": "612"
+        },
+        {
+          "path": "/images/maps/white-sand-street-asylum/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/2d/pjkaxwnpr7zjo4u4kn9gcf07imf9don.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%99%BD%E6%B2%99%E8%A1%97%E7%96%AF%E4%BA%BA%E9%99%A2",
+          "kind": "layout",
+          "bytes": 919848,
+          "sha256": "989b43b7384594ec05e7a87d228b3455a8b648227f7ef795b87adfd49d62bde8",
+          "sourceLabel": "白沙街疯人院 俯视图.png",
+          "width": "1534",
+          "height": "762"
+        },
+        {
+          "path": "/images/maps/white-sand-street-asylum/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/26/643sikbcj4kzgwykp3t3yow17payrwd.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%99%BD%E6%B2%99%E8%A1%97%E7%96%AF%E4%BA%BA%E9%99%A2",
+          "kind": "floor",
+          "bytes": 5171972,
+          "sha256": "07d7e83e4f9383a8d90aaf53ee81ead8cd80df250f3213da2f34c41099d22c66",
+          "sourceLabel": "白沙街疯人院 小地图 全.png",
+          "width": "2643",
+          "height": "2294"
+        }
+      ],
+      "errors": []
+    },
+    "red-church-night": {
+      "id": "red-church-night",
+      "name": {
+        "en": "Red Church (Night)",
+        "th": "โบสถ์แดง (กลางคืน)"
+      },
+      "competition": false,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82%EF%BC%88%E5%A4%9C%EF%BC%89",
+      "assets": [
+        {
+          "path": "/images/maps/red-church-night/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/d/d0/kocsohfjp1lmjwq8wh6dk4yelh00llc.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82%EF%BC%88%E5%A4%9C%EF%BC%89",
+          "kind": "scene",
+          "bytes": 601367,
+          "sha256": "ca3eaae5a750ff9cc6ed46cd6c847b89e66f0cdda3604e7d246ad4c029af0608",
+          "sourceLabel": "万圣节 红教堂 缩略图.png",
+          "width": "705",
+          "height": "477"
+        },
+        {
+          "path": "/images/maps/red-church-night/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/4/4c/3v7le751h722gdh0mpgr6l3pkldmilv.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82%EF%BC%88%E5%A4%9C%EF%BC%89",
+          "kind": "layout",
+          "bytes": 484750,
+          "sha256": "19b269f16fa9c34388ad1431ad38de77f603c2563f760825bdecaa81b2c19795",
+          "sourceLabel": "红教堂（夜） 俯视图 全.png",
+          "width": "652",
+          "height": "652"
+        }
+      ],
+      "errors": []
+    },
+    "eversleeping-town-large": {
+      "id": "eversleeping-town-large",
+      "name": {
+        "en": "Eversleeping Town (Large)",
+        "th": "เมืองหลับใหล (ขนาดใหญ่)"
+      },
+      "competition": false,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87%EF%BC%88%E5%A4%A7%EF%BC%89",
+      "assets": [
+        {
+          "path": "/images/maps/eversleeping-town-large/scene-1.jpg",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/3/34/qxw9d6eg3cz3n5ure5hwm59i3fpa9e5.jpg",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87%EF%BC%88%E5%A4%A7%EF%BC%89",
+          "kind": "scene",
+          "bytes": 300145,
+          "sha256": "cf832c42cb169b025d41ad0021f5d3df58cb193ef3fa4feb24a9d62253755397",
+          "sourceLabel": "永眠镇地图上线.jpg",
+          "width": "2313",
+          "height": "1080"
+        },
+        {
+          "path": "/images/maps/eversleeping-town-large/layout-1.jpg",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/9/9c/io4mcv9i5qwtupy66zterj60r62snxy.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87%EF%BC%88%E5%A4%A7%EF%BC%89",
+          "kind": "layout",
+          "bytes": 32646,
+          "sha256": "b15389ae020df59396e7dfc95407039cd3984c746f79dac3e464a9ff3143bfa9",
+          "sourceLabel": "永眠镇（大） 俯视图 全.png",
+          "width": "446",
+          "height": "587"
+        }
+      ],
+      "errors": []
+    },
+    "kreiburg-racecourse": {
+      "id": "kreiburg-racecourse",
+      "name": {
+        "en": "Kreiburg Racecourse",
+        "th": "สนามแข่งม้าไครเบิร์ก"
+      },
+      "competition": false,
+      "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA",
+      "assets": [
+        {
+          "path": "/images/maps/kreiburg-racecourse/scene-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/24/mtf2yxxg3qc3o352ov3qw0b4kiq9le3.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA",
+          "kind": "scene",
+          "bytes": 741984,
+          "sha256": "636b4e987e881e4f1472f5c6e45d93819be9671f9105aa073bc50bcb3a6c4f68",
+          "sourceLabel": "克雷伯格赛马场 缩略图.png",
+          "width": "855",
+          "height": "531"
+        },
+        {
+          "path": "/images/maps/kreiburg-racecourse/layout-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/9/93/kricpnhj80b8iwg9tqs8itrl4teq4p4.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA",
+          "kind": "layout",
+          "bytes": 1692037,
+          "sha256": "f46a5d5436f681b40d9f08f8c6e786cbe8d25faf1f3bf6ab17687dab5d8f18b8",
+          "sourceLabel": "克雷伯格赛马场 俯视图 全.png",
+          "width": "1367",
+          "height": "1158"
+        },
+        {
+          "path": "/images/maps/kreiburg-racecourse/floor-1.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/e/e5/eroipqhob7e3fk200jdqmze1dir5cu8.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA",
+          "kind": "floor",
+          "bytes": 5635156,
+          "sha256": "1a0a7c5198d4c44ff47302eb750042d8638b5fdfa4f51aab2dc51df0e9fbae58",
+          "sourceLabel": "克雷伯格赛马场 小地图 户外.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/kreiburg-racecourse/floor-2.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/e/e3/8inzvrp7i84meu6t5ny3qb1jqkih7qr.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA",
+          "kind": "floor",
+          "bytes": 5595658,
+          "sha256": "33d3d00be567cf489ed8d7ad7463ce023d398ae15a2f5c3dcfc795b788e8f0f5",
+          "sourceLabel": "克雷伯格赛马场 小地图 1F.png",
+          "width": "2643",
+          "height": "2294"
+        },
+        {
+          "path": "/images/maps/kreiburg-racecourse/floor-3.png",
+          "sourceUrl": "https://patchwiki.biligame.com/images/dwrg/2/2e/1h8e9tjs5xaxkk2arctyzfh1gg1tcl5.png",
+          "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA",
+          "kind": "floor",
+          "bytes": 5604156,
+          "sha256": "b672ec3434c2707ed5eb09270df81663578e71f3ca5266d4626b76236a66cc70",
+          "sourceLabel": "克雷伯格赛马场 小地图 2F.png",
+          "width": "2643",
+          "height": "2294"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "notes": [
+    "Character models repackaged from official public glTF as self-contained GLB.",
+    "BWIKI map illustrations: attribution required; noncommercial use only.",
+    "Missing verified model sources: survivor-53 (Prodigy), hunter-36 (Herztier)."
+  ],
+  "distribution": "2D portraits and artwork only; no GLB models are bundled."
+}

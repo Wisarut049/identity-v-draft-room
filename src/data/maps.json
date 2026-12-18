@@ -1,0 +1,392 @@
+[
+  {
+    "id": "arms-factory",
+    "name": {
+      "en": "Arms Factory",
+      "th": "โรงงานอาวุธ"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/arms-factory/scene-1.png",
+    "layoutPath": "/images/maps/arms-factory/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/arms-factory/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/arms-factory/floor-2.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%86%9B%E5%B7%A5%E5%8E%82"
+  },
+  {
+    "id": "sacred-heart-hospital",
+    "name": {
+      "en": "Sacred Heart Hospital",
+      "th": "โรงพยาบาลพระหฤทัย"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/sacred-heart-hospital/scene-1.png",
+    "layoutPath": "/images/maps/sacred-heart-hospital/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/sacred-heart-hospital/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/sacred-heart-hospital/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/sacred-heart-hospital/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%9C%A3%E5%BF%83%E5%8C%BB%E9%99%A2"
+  },
+  {
+    "id": "red-church",
+    "name": {
+      "en": "Red Church",
+      "th": "โบสถ์แดง"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/red-church/scene-1.png",
+    "layoutPath": "/images/maps/red-church/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/red-church/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/red-church/floor-2.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82"
+  },
+  {
+    "id": "lakeside-village",
+    "name": {
+      "en": "Lakeside Village",
+      "th": "หมู่บ้านริมทะเลสาบ"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/lakeside-village/scene-1.png",
+    "layoutPath": "/images/maps/lakeside-village/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/lakeside-village/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/lakeside-village/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/lakeside-village/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B9%96%E6%99%AF%E6%9D%91"
+  },
+  {
+    "id": "moonlit-river-park",
+    "name": {
+      "en": "Moonlit River Park",
+      "th": "สวนสนุกแสงจันทร์"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/moonlit-river-park/scene-1.png",
+    "layoutPath": "/images/maps/moonlit-river-park/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/moonlit-river-park/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/moonlit-river-park/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/moonlit-river-park/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%9C%88%E4%BA%AE%E6%B2%B3%E5%85%AC%E5%9B%AD"
+  },
+  {
+    "id": "leos-memory",
+    "name": {
+      "en": "Leo’s Memory",
+      "th": "ความทรงจำของลีโอ"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/leos-memory/scene-1.png",
+    "layoutPath": "/images/maps/leos-memory/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/leos-memory/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/leos-memory/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/leos-memory/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E9%87%8C%E5%A5%A5%E7%9A%84%E5%9B%9E%E5%BF%86"
+  },
+  {
+    "id": "eversleeping-town",
+    "name": {
+      "en": "Eversleeping Town",
+      "th": "เมืองหลับใหล"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/eversleeping-town/scene-1.png",
+    "layoutPath": "/images/maps/eversleeping-town/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/eversleeping-town/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/eversleeping-town/floor-2.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87"
+  },
+  {
+    "id": "chinatown",
+    "name": {
+      "en": "Chinatown",
+      "th": "ไชน่าทาวน์"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/chinatown/scene-1.png",
+    "layoutPath": "/images/maps/chinatown/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/chinatown/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/chinatown/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/chinatown/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%94%90%E4%BA%BA%E8%A1%97"
+  },
+  {
+    "id": "darkwoods",
+    "name": {
+      "en": "Darkwoods",
+      "th": "ป่ามืด"
+    },
+    "competition": true,
+    "scenePath": "/images/maps/darkwoods/scene-1.png",
+    "layoutPath": "/images/maps/darkwoods/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/darkwoods/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/darkwoods/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/darkwoods/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E4%B8%8D%E5%BD%92%E6%9E%97"
+  },
+  {
+    "id": "white-sand-street-asylum",
+    "name": {
+      "en": "White Sand Street Asylum",
+      "th": "สถานบำบัดถนนทรายขาว"
+    },
+    "competition": false,
+    "scenePath": "/images/maps/white-sand-street-asylum/scene-1.png",
+    "layoutPath": "/images/maps/white-sand-street-asylum/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "มินิแมพ",
+          "en": "Minimap"
+        },
+        "imagePath": "/images/maps/white-sand-street-asylum/floor-1.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E7%99%BD%E6%B2%99%E8%A1%97%E7%96%AF%E4%BA%BA%E9%99%A2"
+  },
+  {
+    "id": "golden-cave",
+    "name": {
+      "en": "Golden Cave",
+      "th": "ถ้ำทองคำ"
+    },
+    "competition": false,
+    "scenePath": "/images/maps/golden-cave/scene-1.png",
+    "layoutPath": "/images/maps/golden-cave/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "แผนผังส่วนที่ 2",
+          "en": "Layout 2"
+        },
+        "imagePath": "/images/maps/golden-cave/layout-2.png"
+      },
+      {
+        "name": {
+          "th": "แผนผังส่วนที่ 3",
+          "en": "Layout 3"
+        },
+        "imagePath": "/images/maps/golden-cave/layout-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E9%97%AA%E9%87%91%E7%9F%B3%E7%AA%9F"
+  },
+  {
+    "id": "kreiburg-racecourse",
+    "name": {
+      "en": "Kreiburg Racecourse",
+      "th": "สนามแข่งม้าไครเบิร์ก"
+    },
+    "competition": false,
+    "scenePath": "/images/maps/kreiburg-racecourse/scene-1.png",
+    "layoutPath": "/images/maps/kreiburg-racecourse/layout-1.png",
+    "floors": [
+      {
+        "name": {
+          "th": "พื้นที่ภายนอก",
+          "en": "Outdoors"
+        },
+        "imagePath": "/images/maps/kreiburg-racecourse/floor-1.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 1",
+          "en": "Floor 1"
+        },
+        "imagePath": "/images/maps/kreiburg-racecourse/floor-2.png"
+      },
+      {
+        "name": {
+          "th": "ชั้น 2",
+          "en": "Floor 2"
+        },
+        "imagePath": "/images/maps/kreiburg-racecourse/floor-3.png"
+      }
+    ],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E5%85%8B%E9%9B%B7%E4%BC%AF%E6%A0%BC%E8%B5%9B%E9%A9%AC%E5%9C%BA"
+  },
+  {
+    "id": "red-church-night",
+    "name": {
+      "en": "Red Church (Night)",
+      "th": "โบสถ์แดง (กลางคืน)"
+    },
+    "competition": false,
+    "scenePath": "/images/maps/red-church-night/scene-1.png",
+    "layoutPath": "/images/maps/red-church-night/layout-1.png",
+    "floors": [],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E7%BA%A2%E6%95%99%E5%A0%82%EF%BC%88%E5%A4%9C%EF%BC%89"
+  },
+  {
+    "id": "eversleeping-town-large",
+    "name": {
+      "en": "Eversleeping Town (Large)",
+      "th": "เมืองหลับใหล (ขนาดใหญ่)"
+    },
+    "competition": false,
+    "scenePath": "/images/maps/eversleeping-town-large/scene-1.jpg",
+    "layoutPath": "/images/maps/eversleeping-town-large/layout-1.jpg",
+    "floors": [],
+    "sourcePage": "https://wiki.biligame.com/dwrg/%E6%B0%B8%E7%9C%A0%E9%95%87%EF%BC%88%E5%A4%A7%EF%BC%89"
+  }
+]
